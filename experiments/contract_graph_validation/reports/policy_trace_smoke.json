@@ -1,0 +1,12 @@
+{
+  "traces": [
+    {
+      "seed": 11,
+      "branching_b": 2,
+      "depth_d": 1,
+      "escalation_policy": "monotone",
+      "halt_steps": 5,
+      "safe_termination": true
+    }
+  ]
+}

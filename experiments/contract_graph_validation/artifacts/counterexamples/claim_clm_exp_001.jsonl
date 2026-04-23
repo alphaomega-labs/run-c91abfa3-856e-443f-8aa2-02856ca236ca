@@ -1,0 +1,4 @@
+{"claim_id": "CLM-EXP-001", "witness_id": "CE1-11", "violated_assumption": "adapter_closure", "trace_steps": 4, "note": "Adapter codomain leaves target precondition set."}
+{"claim_id": "CLM-EXP-001", "witness_id": "CE1-23", "violated_assumption": "adapter_closure", "trace_steps": 4, "note": "Adapter codomain leaves target precondition set."}
+{"claim_id": "CLM-EXP-001", "witness_id": "CE1-37", "violated_assumption": "adapter_closure", "trace_steps": 3, "note": "Adapter codomain leaves target precondition set."}
+{"claim_id": "CLM-EXP-001", "witness_id": "CE1-53", "violated_assumption": "adapter_closure", "trace_steps": 4, "note": "Adapter codomain leaves target precondition set."}

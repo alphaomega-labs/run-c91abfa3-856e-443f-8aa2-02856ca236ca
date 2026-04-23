@@ -1,0 +1,10 @@
+{
+  "graph_path": "resources/codebases/quarks-e2c886f43f88/quarks/backend/src/quarks/orchestrator/graph.py",
+  "contracts_path": "resources/codebases/quarks-e2c886f43f88/quarks/backend/src/quarks/contracts/phase_contracts.py",
+  "coordinator_path": "resources/codebases/quarks-e2c886f43f88/quarks/backend/src/quarks/orchestrator/coordinator.py",
+  "graph_hash": "f1089f27dac8e6e002ff10d804ec870bd6fd662c5d4f1ea074a40cf7bd4a2c04",
+  "contracts_hash": "d171f49daa88e9fe5d5e506cdae4764850dc0a732cfa2ed686be1094e713abab",
+  "coordinator_hash": "2166b00c59236b78026f3ffac7892d9541117097d21f5df63540e3a5decf1908",
+  "node_count_estimate": 1,
+  "edge_count_estimate": 1
+}

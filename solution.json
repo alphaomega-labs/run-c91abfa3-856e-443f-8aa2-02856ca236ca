@@ -1,0 +1,41 @@
+{
+  "abstract": null,
+  "artifacts": [
+    {
+      "kind": "github_repo",
+      "label": "GitHub Repo",
+      "uri": "https://github.com/alphaomega-labs/run-c91abfa3-856e-443f-8aa2-02856ca236ca"
+    },
+    {
+      "kind": "paper_pdf",
+      "label": "Paper PDF",
+      "uri": "https://raw.githubusercontent.com/alphaomega-labs/run-c91abfa3-856e-443f-8aa2-02856ca236ca/main/paper/main.pdf"
+    },
+    {
+      "kind": "paper_thumbnail",
+      "label": "Paper Thumbnail",
+      "uri": "https://raw.githubusercontent.com/alphaomega-labs/run-c91abfa3-856e-443f-8aa2-02856ca236ca/main/paper/thumbnail.png"
+    },
+    {
+      "kind": "latex_sources",
+      "label": "LaTeX Sources",
+      "uri": "https://github.com/alphaomega-labs/run-c91abfa3-856e-443f-8aa2-02856ca236ca/blob/main/paper/main.tex"
+    }
+  ],
+  "artifacts_summary": "Produced a compile-ready formal manuscript at paper/main.tex from the conference template, compiled paper/main.pdf with auditable page markers, reused paper/references.bib, refreshed paper/EQUATION_USAGE_MAP.md, and synchronized phase_outputs/research_trace.json with claim-evidence links and unresolved-gap tracking.",
+  "context_id": "c91abfa3-856e-443f-8aa2-02856ca236ca",
+  "created_at": "2026-04-23 18:41:36.141222+00:00",
+  "paper_pdf_url": "https://raw.githubusercontent.com/alphaomega-labs/run-c91abfa3-856e-443f-8aa2-02856ca236ca/main/paper/main.pdf",
+  "paper_thumbnail_url": "https://raw.githubusercontent.com/alphaomega-labs/run-c91abfa3-856e-443f-8aa2-02856ca236ca/main/paper/thumbnail.png",
+  "parent_run_id": "c91abfa3-856e-443f-8aa2-02856ca236ca",
+  "pipeline_id": "c91abfa3-856e-443f-8aa2-02856ca236ca",
+  "preview_run_id": "0e93f0a6-9e9b-4cf6-8d86-15ef5ef1d9b2",
+  "published_run_id": "0e93f0a6-9e9b-4cf6-8d86-15ef5ef1d9b2",
+  "repo_url": "https://github.com/alphaomega-labs/run-c91abfa3-856e-443f-8aa2-02856ca236ca",
+  "request_text": null,
+  "root_run_id": "c91abfa3-856e-443f-8aa2-02856ca236ca",
+  "run_id": "0e93f0a6-9e9b-4cf6-8d86-15ef5ef1d9b2",
+  "session_id": "c91abfa3-856e-443f-8aa2-02856ca236ca",
+  "title": null,
+  "updated_at": "2026-04-23 19:20:05.822530+00:00"
+}

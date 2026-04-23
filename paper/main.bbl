@@ -1,0 +1,329 @@
+\begin{thebibliography}{42}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[AALST(1998)]{S034}
+W.~M. P. VAN~DER AALST.
+\newblock The application of petri nets to workflow management.
+\newblock 1998.
+\newblock \doi{10.1142/S0218126698000043}.
+\newblock URL \url{https://doi.org/10.1142/S0218126698000043}.
+
+\bibitem[Alur \& Dill(1994)Alur and Dill]{S029}
+Rajeev Alur and David~L. Dill.
+\newblock A theory of timed automata.
+\newblock 1994.
+\newblock \doi{10.1016/0304-3975(94)90010-8}.
+\newblock URL \url{https://doi.org/10.1016/0304-3975(94)90010-8}.
+
+\bibitem[Camilli(2020)]{S036}
+Matteo Camilli.
+\newblock Continuous formal verification of microservice-based process flows.
+\newblock 2020.
+\newblock \doi{10.1007/978-3-030-59155-7\_31}.
+\newblock URL \url{https://doi.org/10.1007/978-3-030-59155-7\_31}.
+
+\bibitem[Chandy \& Lamport(1985)Chandy and Lamport]{S032}
+K.~Mani Chandy and Leslie Lamport.
+\newblock Distributed snapshots.
+\newblock 1985.
+\newblock \doi{10.1145/214451.214456}.
+\newblock URL \url{https://doi.org/10.1145/214451.214456}.
+
+\bibitem[Chen et~al.(2023)Chen, Su, Zuo, Yang, Yuan, Chan, Yu, Lu, Hung, Qian,
+  Qin, Cong, Xie, Liu, Sun, and Zhou]{S007}
+Weize Chen, Yusheng Su, Jingwei Zuo, Cheng Yang, Chenfei Yuan, Chi-Min Chan,
+  Heyang Yu, Yaxi Lu, Yi-Hsin Hung, Chen Qian, Yujia Qin, Xin Cong, Ruobing
+  Xie, Zhiyuan Liu, Maosong Sun, and Jie Zhou.
+\newblock Agentverse: Facilitating multi-agent collaboration and exploring
+  emergent behaviors, 2023.
+\newblock URL \url{https://arxiv.org/abs/2308.10848}.
+
+\bibitem[Clarke et~al.(1986)Clarke, Emerson, and Sistla]{S030}
+E.~M. Clarke, E.~A. Emerson, and A.~P. Sistla.
+\newblock Automatic verification of finite-state concurrent systems using
+  temporal logic specifications.
+\newblock 1986.
+\newblock \doi{10.1145/5397.5399}.
+\newblock URL \url{https://doi.org/10.1145/5397.5399}.
+
+\bibitem[de~Moura \& Bjørner(2008)de~Moura and Bjørner]{S031}
+Leonardo de~Moura and Nikolaj Bjørner.
+\newblock Z3: An efficient smt solver.
+\newblock 2008.
+\newblock \doi{10.1007/978-3-540-78800-3\_24}.
+\newblock URL \url{https://doi.org/10.1007/978-3-540-78800-3\_24}.
+
+\bibitem[Dinu et~al.(2024)Dinu, Leoveanu-Condrei, Holzleitner, Zellinger,
+  Hochreiter, Rudolph, Thoma, and Frey]{S002}
+Marius-Constantin Dinu, Claudiu Leoveanu-Condrei, Markus Holzleitner, Werner
+  Zellinger, Sepp Hochreiter, Sebastian Rudolph, Steffen Thoma, and Jonas Frey.
+\newblock Symbolicai: A framework for logic-based approaches combining
+  generative models and solvers, 2024.
+\newblock URL \url{https://arxiv.org/abs/2402.00854}.
+
+\bibitem[(editor)(2008)]{S038}
+Martin~Leucker (editor).
+\newblock Runtime verification.
+\newblock 2008.
+\newblock \doi{10.1007/978-3-540-89247-2}.
+\newblock URL \url{https://doi.org/10.1007/978-3-540-89247-2}.
+
+\bibitem[Ferrag et~al.(2025)Ferrag, Tihanyi, and Debbah]{S021}
+Mohamed~Amine Ferrag, Norbert Tihanyi, and Merouane Debbah.
+\newblock From llm reasoning to autonomous ai agents: A comprehensive review,
+  2025.
+\newblock URL \url{https://arxiv.org/abs/2504.19678}.
+
+\bibitem[Findler \& Felleisen(2002)Findler and Felleisen]{S025}
+Robert~Bruce Findler and Matthias Felleisen.
+\newblock Contracts for higher-order functions.
+\newblock 2002.
+\newblock \doi{10.1145/581478.581484}.
+\newblock URL \url{https://doi.org/10.1145/581478.581484}.
+
+\bibitem[Hoare(1969)]{S026}
+C.~A.~R. Hoare.
+\newblock An axiomatic basis for computer programming.
+\newblock 1969.
+\newblock \doi{10.1145/363235.363259}.
+\newblock URL \url{https://doi.org/10.1145/363235.363259}.
+
+\bibitem[Hong et~al.(2023)Hong, Zhuge, Chen, Zheng, Cheng, Zhang, Wang, Wang,
+  Yau, Lin, Zhou, Ran, Xiao, Wu, and Schmidhuber]{S004}
+Sirui Hong, Mingchen Zhuge, Jiaqi Chen, Xiawu Zheng, Yuheng Cheng, Ceyao Zhang,
+  Jinlin Wang, Zili Wang, Steven Ka~Shing Yau, Zijuan Lin, Liyang Zhou, Chenyu
+  Ran, Lingfeng Xiao, Chenglin Wu, and Jürgen Schmidhuber.
+\newblock Metagpt: Meta programming for a multi-agent collaborative framework,
+  2023.
+\newblock URL \url{https://arxiv.org/abs/2308.00352}.
+
+\bibitem[Händler(2023)]{S022}
+Thorsten Händler.
+\newblock Balancing autonomy and alignment: A multi-dimensional taxonomy for
+  autonomous llm-powered multi-agent architectures, 2023.
+\newblock URL \url{https://arxiv.org/abs/2310.03659}.
+
+\bibitem[Jazequel \& Meyer(1997)Jazequel and Meyer]{S024}
+J.-M. Jazequel and B.~Meyer.
+\newblock Design by contract: the lessons of ariane.
+\newblock 1997.
+\newblock \doi{10.1109/2.562936}.
+\newblock URL \url{https://doi.org/10.1109/2.562936}.
+
+\bibitem[Jimenez et~al.(2023)Jimenez, Yang, Wettig, Yao, Pei, Press, and
+  Narasimhan]{S011}
+Carlos~E. Jimenez, John Yang, Alexander Wettig, Shunyu Yao, Kexin Pei, Ofir
+  Press, and Karthik Narasimhan.
+\newblock Swe-bench: Can language models resolve real-world github issues?,
+  2023.
+\newblock URL \url{https://arxiv.org/abs/2310.06770}.
+
+\bibitem[Khattab et~al.(2023)Khattab, Singhvi, Maheshwari, Zhang, Santhanam,
+  Vardhamanan, Haq, Sharma, Joshi, Moazam, Miller, Zaharia, and Potts]{S019}
+Omar Khattab, Arnav Singhvi, Paridhi Maheshwari, Zhiyuan Zhang, Keshav
+  Santhanam, Sri Vardhamanan, Saiful Haq, Ashutosh Sharma, Thomas~T. Joshi,
+  Hanna Moazam, Heather Miller, Matei Zaharia, and Christopher Potts.
+\newblock Dspy: Compiling declarative language model calls into self-improving
+  pipelines, 2023.
+\newblock URL \url{https://arxiv.org/abs/2310.03714}.
+
+\bibitem[Lamport(1978)]{S027}
+Leslie Lamport.
+\newblock Time, clocks, and the ordering of events in a distributed system.
+\newblock 1978.
+\newblock \doi{10.1145/359545.359563}.
+\newblock URL \url{https://doi.org/10.1145/359545.359563}.
+
+\bibitem[Li et~al.(2023)Li, Hammoud, Itani, Khizbullin, and Ghanem]{S006}
+Guohao Li, Hasan Abed Al~Kader Hammoud, Hani Itani, Dmitrii Khizbullin, and
+  Bernard Ghanem.
+\newblock Camel: Communicative agents for "mind" exploration of large language
+  model society, 2023.
+\newblock URL \url{https://arxiv.org/abs/2303.17760}.
+
+\bibitem[Liu et~al.(2023{\natexlab{a}})Liu, Yu, Zhang, Xu, Lei, Lai, Gu, Ding,
+  Men, Yang, Zhang, Deng, Zeng, Du, Zhang, Shen, Zhang, Su, Sun, Huang, Dong,
+  and Tang]{S009}
+Xiao Liu, Hao Yu, Hanchen Zhang, Yifan Xu, Xuanyu Lei, Hanyu Lai, Yu~Gu,
+  Hangliang Ding, Kaiwen Men, Kejuan Yang, Shudan Zhang, Xiang Deng, Aohan
+  Zeng, Zhengxiao Du, Chenhui Zhang, Sheng Shen, Tianjun Zhang, Yu~Su, Huan
+  Sun, Minlie Huang, Yuxiao Dong, and Jie Tang.
+\newblock Agentbench: Evaluating llms as agents, 2023{\natexlab{a}}.
+\newblock URL \url{https://arxiv.org/abs/2308.03688}.
+
+\bibitem[Liu et~al.(2023{\natexlab{b}})Liu, Yao, Zhang, Xue, Heinecke, Murthy,
+  Feng, Chen, Niebles, Arpit, Xu, Mui, Wang, Xiong, and Savarese]{S008}
+Zhiwei Liu, Weiran Yao, Jianguo Zhang, Le~Xue, Shelby Heinecke, Rithesh Murthy,
+  Yihao Feng, Zeyuan Chen, Juan~Carlos Niebles, Devansh Arpit, Ran Xu, Phil
+  Mui, Huan Wang, Caiming Xiong, and Silvio Savarese.
+\newblock Bolaa: Benchmarking and orchestrating llm-augmented autonomous
+  agents, 2023{\natexlab{b}}.
+\newblock URL \url{https://arxiv.org/abs/2308.05960}.
+
+\bibitem[Lu et~al.(2024)Lu, Lu, Lange, Foerster, Clune, and Ha]{S039}
+Chris Lu, Cong Lu, Robert~Tjarko Lange, Jakob Foerster, Jeff Clune, and David
+  Ha.
+\newblock The ai scientist: Towards fully automated open-ended scientific
+  discovery, 2024.
+\newblock URL \url{https://arxiv.org/abs/2408.06292}.
+
+\bibitem[Lu et~al.(2026)Lu, Lu, Lange, Yamada, Hu, Foerster, Ha, Clune, and
+  Team]{S042}
+Chris Lu, Cong Lu, Robert~Tjarko Lange, Yutaro Yamada, Shengran Hu, Jakob
+  Foerster, David Ha, Jeff Clune, and Nature~Article Team.
+\newblock Towards end-to-end automation of ai research.
+\newblock 2026.
+\newblock \doi{10.1038/s41586-026-10265-5}.
+\newblock URL \url{https://doi.org/10.1038/s41586-026-10265-5}.
+
+\bibitem[Madaan et~al.(2023)Madaan, Tandon, Gupta, Hallinan, Gao, Wiegreffe,
+  Alon, Dziri, Prabhumoye, Yang, Gupta, Majumder, Hermann, Welleck,
+  Yazdanbakhsh, and Clark]{S018}
+Aman Madaan, Niket Tandon, Prakhar Gupta, Skyler Hallinan, Luyu Gao, Sarah
+  Wiegreffe, Uri Alon, Nouha Dziri, Shrimai Prabhumoye, Yiming Yang, Shashank
+  Gupta, Bodhisattwa~Prasad Majumder, Katherine Hermann, Sean Welleck, Amir
+  Yazdanbakhsh, and Peter Clark.
+\newblock Self-refine: Iterative refinement with self-feedback, 2023.
+\newblock URL \url{https://arxiv.org/abs/2303.17651}.
+
+\bibitem[Meyer(1992)]{S023}
+B.~Meyer.
+\newblock Applying 'design by contract'.
+\newblock 1992.
+\newblock \doi{10.1109/2.161279}.
+\newblock URL \url{https://doi.org/10.1109/2.161279}.
+
+\bibitem[Peltz(2003)]{S035}
+C.~Peltz.
+\newblock Web services orchestration and choreography.
+\newblock 2003.
+\newblock \doi{10.1109/MC.2003.1236471}.
+\newblock URL \url{https://doi.org/10.1109/MC.2003.1236471}.
+
+\bibitem[Pnueli(1977)]{S028}
+Amir Pnueli.
+\newblock The temporal logic of programs.
+\newblock 1977.
+\newblock \doi{10.1109/SFCS.1977.32}.
+\newblock URL \url{https://doi.org/10.1109/SFCS.1977.32}.
+
+\bibitem[Qian et~al.(2023)Qian, Liu, Liu, Chen, Dang, Li, Yang, Chen, Su, Cong,
+  Xu, Li, Liu, and Sun]{S005}
+Chen Qian, Wei Liu, Hongzhang Liu, Nuo Chen, Yufan Dang, Jiahao Li, Cheng Yang,
+  Weize Chen, Yusheng Su, Xin Cong, Juyuan Xu, Dahai Li, Zhiyuan Liu, and
+  Maosong Sun.
+\newblock Chatdev: Communicative agents for software development, 2023.
+\newblock URL \url{https://arxiv.org/abs/2307.07924}.
+
+\bibitem[Qian et~al.(2024)Qian, Xie, Wang, Liu, Zhu, Xia, Dang, Du, Chen, Yang,
+  Liu, and Sun]{S020}
+Chen Qian, Zihao Xie, YiFei Wang, Wei Liu, Kunlun Zhu, Hanchen Xia, Yufan Dang,
+  Zhuoyun Du, Weize Chen, Cheng Yang, Zhiyuan Liu, and Maosong Sun.
+\newblock Scaling large language model-based multi-agent collaboration, 2024.
+\newblock URL \url{https://arxiv.org/abs/2406.07155}.
+
+\bibitem[Rajsbaum(2001)]{S033}
+Sergio Rajsbaum.
+\newblock Acm sigact news distributed computing column 5.
+\newblock 2001.
+\newblock \doi{10.1145/568425.568433}.
+\newblock URL \url{https://doi.org/10.1145/568425.568433}.
+
+\bibitem[Schick et~al.(2023)Schick, Dwivedi-Yu, Dessì, Raileanu, Lomeli,
+  Zettlemoyer, Cancedda, and Scialom]{S016}
+Timo Schick, Jane Dwivedi-Yu, Roberto Dessì, Roberta Raileanu, Maria Lomeli,
+  Luke Zettlemoyer, Nicola Cancedda, and Thomas Scialom.
+\newblock Toolformer: Language models can teach themselves to use tools, 2023.
+\newblock URL \url{https://arxiv.org/abs/2302.04761}.
+
+\bibitem[Shinn et~al.(2023)Shinn, Cassano, Berman, Gopinath, Narasimhan, and
+  Yao]{S015}
+Noah Shinn, Federico Cassano, Edward Berman, Ashwin Gopinath, Karthik
+  Narasimhan, and Shunyu Yao.
+\newblock Reflexion: Language agents with verbal reinforcement learning, 2023.
+\newblock URL \url{https://arxiv.org/abs/2303.11366}.
+
+\bibitem[Song et~al.(2026)Song, Song, Pfister, Yoon, Wang, Wang, Zheng, Li, and
+  Chen]{S001}
+Yiwen Song, Yale Song, Tomas Pfister, Jinsung Yoon, Yijie Wang, Xingyao Wang,
+  Lianmin Zheng, Irene Li, and Danqi Chen.
+\newblock Paperorchestra: A multi-agent framework for automated ai research
+  paper writing, 2026.
+\newblock URL \url{https://arxiv.org/abs/2604.05018}.
+
+\bibitem[van~der Aalst(2013)]{S037}
+Wil M.~P. van~der Aalst.
+\newblock Business process management: A comprehensive survey.
+\newblock 2013.
+\newblock \doi{10.1155/2013/507984}.
+\newblock URL \url{https://doi.org/10.1155/2013/507984}.
+
+\bibitem[Wang et~al.(2023{\natexlab{a}})Wang, Xie, Jiang, Mandlekar, Xiao, Zhu,
+  Fan, and Anandkumar]{S013}
+Guanzhi Wang, Yuqi Xie, Yunfan Jiang, Ajay Mandlekar, Chaowei Xiao, Yuke Zhu,
+  Linxi Fan, and Anima Anandkumar.
+\newblock Voyager: An open-ended embodied agent with large language models,
+  2023{\natexlab{a}}.
+\newblock URL \url{https://arxiv.org/abs/2305.16291}.
+
+\bibitem[Wang et~al.(2023{\natexlab{b}})Wang, Xu, Lan, Hu, Lan, Lee, and
+  Lim]{S014}
+Lei Wang, Wanyu Xu, Yihuai Lan, Zhiqiang Hu, Yunshi Lan, Roy Ka-Wei Lee, and
+  Ee-Peng Lim.
+\newblock Plan-and-solve prompting: Improving zero-shot chain-of-thought
+  reasoning by large language models, 2023{\natexlab{b}}.
+\newblock URL \url{https://arxiv.org/abs/2305.04091}.
+
+\bibitem[Wang et~al.(2024)Wang, Long, Fan, Wei, Huang, Sun, Zhang, and
+  Li]{S041}
+Siyuan Wang, Zhuohan Long, Zhihao Fan, Zhongyu Wei, Xuanjing Huang, Haotian
+  Sun, Yuanhang Zhang, and Yuchen Li.
+\newblock Benchmark self-evolving: A multi-agent framework for dynamic llm
+  evaluation, 2024.
+\newblock URL \url{https://arxiv.org/abs/2402.11443}.
+
+\bibitem[Wu et~al.(2023)Wu, Bansal, Zhang, Wu, Li, Zhu, Jiang, Zhang, Zhang,
+  Liu, Awadallah, White, Burger, and Wang]{S003}
+Qingyun Wu, Gagan Bansal, Jieyu Zhang, Yiran Wu, Beibin Li, Erkang Zhu,
+  Li~Jiang, Xiaoyun Zhang, Shaokun Zhang, Jiale Liu, Ahmed~Hassan Awadallah,
+  Ryen~W White, Doug Burger, and Chi Wang.
+\newblock Autogen: Enabling next-gen llm applications via multi-agent
+  conversation, 2023.
+\newblock URL \url{https://arxiv.org/abs/2308.08155}.
+
+\bibitem[Yang et~al.(2024)Yang, Jimenez, Wettig, Lieret, Yao, Narasimhan, and
+  Press]{S040}
+John Yang, Carlos~E. Jimenez, Alexander Wettig, Kilian Lieret, Shunyu Yao,
+  Karthik Narasimhan, and Ofir Press.
+\newblock Swe-agent: Agent-computer interfaces enable automated software
+  engineering, 2024.
+\newblock URL \url{https://arxiv.org/abs/2405.15793}.
+
+\bibitem[Yao et~al.(2022)Yao, Zhao, Yu, Du, Shafran, Narasimhan, and Cao]{S017}
+Shunyu Yao, Jeffrey Zhao, Dian Yu, Nan Du, Izhak Shafran, Karthik Narasimhan,
+  and Yuan Cao.
+\newblock React: Synergizing reasoning and acting in language models, 2022.
+\newblock URL \url{https://arxiv.org/abs/2210.03629}.
+
+\bibitem[Yao et~al.(2023)Yao, Yu, Zhao, Shafran, Griffiths, Cao, and
+  Narasimhan]{S012}
+Shunyu Yao, Dian Yu, Jeffrey Zhao, Izhak Shafran, Thomas~L. Griffiths, Yuan
+  Cao, and Karthik Narasimhan.
+\newblock Tree of thoughts: Deliberate problem solving with large language
+  models, 2023.
+\newblock URL \url{https://arxiv.org/abs/2305.10601}.
+
+\bibitem[Zhou et~al.(2023)Zhou, Xu, Zhu, Zhou, Lo, Sridhar, Cheng, Ou, Bisk,
+  Fried, Alon, and Neubig]{S010}
+Shuyan Zhou, Frank~F. Xu, Hao Zhu, Xuhui Zhou, Robert Lo, Abishek Sridhar,
+  Xianyi Cheng, Tianyue Ou, Yonatan Bisk, Daniel Fried, Uri Alon, and Graham
+  Neubig.
+\newblock Webarena: A realistic web environment for building autonomous agents,
+  2023.
+\newblock URL \url{https://arxiv.org/abs/2307.13854}.
+
+\end{thebibliography}

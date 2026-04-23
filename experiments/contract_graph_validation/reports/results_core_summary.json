@@ -1,0 +1,20 @@
+{
+  "figures": [
+    "paper/figures/fig_invariant_violation_boundary.pdf",
+    "paper/figures/fig_bounded_vs_unbounded_halt_envelope.pdf",
+    "paper/figures/fig_claim_regime_mismatch_panels.pdf"
+  ],
+  "tables": [
+    "paper/tables/tab_theorem_audit_safety.csv",
+    "paper/tables/tab_recoverability_impossibility_audit.csv",
+    "paper/tables/tab_theorem_audit_master.csv"
+  ],
+  "datasets": [
+    "experiments/contract_graph_validation/data/quarks_snapshot.json",
+    "experiments/contract_graph_validation/artifacts/counterexamples/claim_clm_exp_001.jsonl"
+  ],
+  "sympy_report": [
+    "experiments/contract_graph_validation/reports/sympy_report.md",
+    "experiments/contract_graph_validation/reports/sympy_report.json"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "generated_at": "2026-04-23T16:15:55.311546+00:00",
+  "policy": "proof_first_local_core_with_optional_external_comparators",
+  "datasets": [
+    {
+      "alias": "quarks_phase_graph_contract_corpus",
+      "source": "resources/quarks.zip",
+      "checksum": "sha256:e2c886f43f887c3ad29aa63879da43e9399a4568076fd96ecac35241b3b98c4c",
+      "status": "materialized",
+      "local_path": "resources/codebases/quarks-e2c886f43f88/quarks/backend/src/quarks",
+      "snapshot": "experiments/contract_graph_validation/data/quarks_snapshot.json"
+    },
+    {
+      "alias": "synthetic_counterexample_suite",
+      "source": "experiments/src/generators/counterexample_generator.py",
+      "status": "materialized",
+      "local_path": "experiments/contract_graph_validation/artifacts/counterexamples/claim_clm_exp_001.jsonl"
+    },
+    {
+      "alias": "policy_trace_stress_suite",
+      "source": "experiments/src/generators/policy_trace_generator.py",
+      "status": "materialized",
+      "local_path": "experiments/contract_graph_validation/reports/policy_trace_smoke.json"
+    }
+  ],
+  "external_candidates": [
+    {
+      "alias": "symbolicai_vertex_traces",
+      "url": "https://github.com/ExtensityAI/symbolicai",
+      "retrieved_at": "2026-04-23T16:15:55.311534+00:00",
+      "status": "reachable",
+      "version": "fd7febc104ad530adecb317098aff79d2967a48d",
+      "license": "unknown",
+      "local_materialization": null
+    },
+    {
+      "alias": "swe_bench_lite_policy_traces",
+      "url": "https://github.com/SWE-agent/SWE-agent",
+      "retrieved_at": "2026-04-23T16:15:55.311542+00:00",
+      "status": "reachable",
+      "version": "a352ac7aac5af428ad0877c6d0bb49a8a143e8b2",
+      "license": "MIT",
+      "local_materialization": null
+    },
+    {
+      "alias": "benchmark_self_evolving_release",
+      "url": "https://github.com/NanshineLoong/Self-Evolving-Benchmark",
+      "retrieved_at": "2026-04-23T16:15:55.311544+00:00",
+      "status": "reachable",
+      "version": "6a3b486d34207c957191ea3c7b5e5dce19b445e1",
+      "license": "unknown",
+      "local_materialization": null
+    }
+  ],
+  "acquisition_outcome": "fallback_applied",
+  "outcome_note": "Proof-first claims closed with local theorem-regime evidence; external comparators probed and version-pinned but deferred from full materialization."
+}

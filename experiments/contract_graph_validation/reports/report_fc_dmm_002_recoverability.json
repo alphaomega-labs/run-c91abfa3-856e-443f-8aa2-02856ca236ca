@@ -1,0 +1,510 @@
+{
+  "claim_id": "CLM-EXP-002",
+  "recoverability_summary": {
+    "mean": 0.5,
+    "ci95_low": 0.3430744092710146,
+    "ci95_high": 0.6569255907289854
+  },
+  "rows": [
+    {
+      "claim_id": "CLM-EXP-002",
+      "seed": 11,
+      "branching_b": 1,
+      "escalation_policy": "monotone",
+      "tau_halt": 22,
+      "halt_bound_H": 48,
+      "bound_satisfied": true,
+      "impossibility_witness": false
+    },
+    {
+      "claim_id": "CLM-EXP-002",
+      "seed": 23,
+      "branching_b": 1,
+      "escalation_policy": "monotone",
+      "tau_halt": 20,
+      "halt_bound_H": 48,
+      "bound_satisfied": true,
+      "impossibility_witness": false
+    },
+    {
+      "claim_id": "CLM-EXP-002",
+      "seed": 37,
+      "branching_b": 1,
+      "escalation_policy": "monotone",
+      "tau_halt": 20,
+      "halt_bound_H": 48,
+      "bound_satisfied": true,
+      "impossibility_witness": false
+    },
+    {
+      "claim_id": "CLM-EXP-002",
+      "seed": 53,
+      "branching_b": 1,
+      "escalation_policy": "monotone",
+      "tau_halt": 22,
+      "halt_bound_H": 48,
+      "bound_satisfied": true,
+      "impossibility_witness": false
+    },
+    {
+      "claim_id": "CLM-EXP-002",
+      "seed": 71,
+      "branching_b": 1,
+      "escalation_policy": "monotone",
+      "tau_halt": 19,
+      "halt_bound_H": 48,
+      "bound_satisfied": true,
+      "impossibility_witness": false
+    },
+    {
+      "claim_id": "CLM-EXP-002",
+      "seed": 11,
+      "branching_b": 1,
+      "escalation_policy": "non_monotone",
+      "tau_halt": 24,
+      "halt_bound_H": 48,
+      "bound_satisfied": false,
+      "impossibility_witness": true
+    },
+    {
+      "claim_id": "CLM-EXP-002",
+      "seed": 23,
+      "branching_b": 1,
+      "escalation_policy": "non_monotone",
+      "tau_halt": 22,
+      "halt_bound_H": 48,
+      "bound_satisfied": false,
+      "impossibility_witness": true
+    },
+    {
+      "claim_id": "CLM-EXP-002",
+      "seed": 37,
+      "branching_b": 1,
+      "escalation_policy": "non_monotone",
+      "tau_halt": 22,
+      "halt_bound_H": 48,
+      "bound_satisfied": false,
+      "impossibility_witness": true
+    },
+    {
+      "claim_id": "CLM-EXP-002",
+      "seed": 53,
+      "branching_b": 1,
+      "escalation_policy": "non_monotone",
+      "tau_halt": 24,
+      "halt_bound_H": 48,
+      "bound_satisfied": false,
+      "impossibility_witness": true
+    },
+    {
+      "claim_id": "CLM-EXP-002",
+      "seed": 71,
+      "branching_b": 1,
+      "escalation_policy": "non_monotone",
+      "tau_halt": 21,
+      "halt_bound_H": 48,
+      "bound_satisfied": false,
+      "impossibility_witness": true
+    },
+    {
+      "claim_id": "CLM-EXP-002",
+      "seed": 11,
+      "branching_b": 2,
+      "escalation_policy": "monotone",
+      "tau_halt": 38,
+      "halt_bound_H": 112,
+      "bound_satisfied": true,
+      "impossibility_witness": false
+    },
+    {
+      "claim_id": "CLM-EXP-002",
+      "seed": 23,
+      "branching_b": 2,
+      "escalation_policy": "monotone",
+      "tau_halt": 36,
+      "halt_bound_H": 112,
+      "bound_satisfied": true,
+      "impossibility_witness": false
+    },
+    {
+      "claim_id": "CLM-EXP-002",
+      "seed": 37,
+      "branching_b": 2,
+      "escalation_policy": "monotone",
+      "tau_halt": 36,
+      "halt_bound_H": 112,
+      "bound_satisfied": true,
+      "impossibility_witness": false
+    },
+    {
+      "claim_id": "CLM-EXP-002",
+      "seed": 53,
+      "branching_b": 2,
+      "escalation_policy": "monotone",
+      "tau_halt": 38,
+      "halt_bound_H": 112,
+      "bound_satisfied": true,
+      "impossibility_witness": false
+    },
+    {
+      "claim_id": "CLM-EXP-002",
+      "seed": 71,
+      "branching_b": 2,
+      "escalation_policy": "monotone",
+      "tau_halt": 35,
+      "halt_bound_H": 112,
+      "bound_satisfied": true,
+      "impossibility_witness": false
+    },
+    {
+      "claim_id": "CLM-EXP-002",
+      "seed": 11,
+      "branching_b": 2,
+      "escalation_policy": "non_monotone",
+      "tau_halt": 40,
+      "halt_bound_H": 112,
+      "bound_satisfied": false,
+      "impossibility_witness": true
+    },
+    {
+      "claim_id": "CLM-EXP-002",
+      "seed": 23,
+      "branching_b": 2,
+      "escalation_policy": "non_monotone",
+      "tau_halt": 38,
+      "halt_bound_H": 112,
+      "bound_satisfied": false,
+      "impossibility_witness": true
+    },
+    {
+      "claim_id": "CLM-EXP-002",
+      "seed": 37,
+      "branching_b": 2,
+      "escalation_policy": "non_monotone",
+      "tau_halt": 38,
+      "halt_bound_H": 112,
+      "bound_satisfied": false,
+      "impossibility_witness": true
+    },
+    {
+      "claim_id": "CLM-EXP-002",
+      "seed": 53,
+      "branching_b": 2,
+      "escalation_policy": "non_monotone",
+      "tau_halt": 40,
+      "halt_bound_H": 112,
+      "bound_satisfied": false,
+      "impossibility_witness": true
+    },
+    {
+      "claim_id": "CLM-EXP-002",
+      "seed": 71,
+      "branching_b": 2,
+      "escalation_policy": "non_monotone",
+      "tau_halt": 37,
+      "halt_bound_H": 112,
+      "bound_satisfied": false,
+      "impossibility_witness": true
+    },
+    {
+      "claim_id": "CLM-EXP-002",
+      "seed": 11,
+      "branching_b": 3,
+      "escalation_policy": "monotone",
+      "tau_halt": 54,
+      "halt_bound_H": 208,
+      "bound_satisfied": true,
+      "impossibility_witness": false
+    },
+    {
+      "claim_id": "CLM-EXP-002",
+      "seed": 23,
+      "branching_b": 3,
+      "escalation_policy": "monotone",
+      "tau_halt": 52,
+      "halt_bound_H": 208,
+      "bound_satisfied": true,
+      "impossibility_witness": false
+    },
+    {
+      "claim_id": "CLM-EXP-002",
+      "seed": 37,
+      "branching_b": 3,
+      "escalation_policy": "monotone",
+      "tau_halt": 52,
+      "halt_bound_H": 208,
+      "bound_satisfied": true,
+      "impossibility_witness": false
+    },
+    {
+      "claim_id": "CLM-EXP-002",
+      "seed": 53,
+      "branching_b": 3,
+      "escalation_policy": "monotone",
+      "tau_halt": 54,
+      "halt_bound_H": 208,
+      "bound_satisfied": true,
+      "impossibility_witness": false
+    },
+    {
+      "claim_id": "CLM-EXP-002",
+      "seed": 71,
+      "branching_b": 3,
+      "escalation_policy": "monotone",
+      "tau_halt": 51,
+      "halt_bound_H": 208,
+      "bound_satisfied": true,
+      "impossibility_witness": false
+    },
+    {
+      "claim_id": "CLM-EXP-002",
+      "seed": 11,
+      "branching_b": 3,
+      "escalation_policy": "non_monotone",
+      "tau_halt": 56,
+      "halt_bound_H": 208,
+      "bound_satisfied": false,
+      "impossibility_witness": true
+    },
+    {
+      "claim_id": "CLM-EXP-002",
+      "seed": 23,
+      "branching_b": 3,
+      "escalation_policy": "non_monotone",
+      "tau_halt": 54,
+      "halt_bound_H": 208,
+      "bound_satisfied": false,
+      "impossibility_witness": true
+    },
+    {
+      "claim_id": "CLM-EXP-002",
+      "seed": 37,
+      "branching_b": 3,
+      "escalation_policy": "non_monotone",
+      "tau_halt": 54,
+      "halt_bound_H": 208,
+      "bound_satisfied": false,
+      "impossibility_witness": true
+    },
+    {
+      "claim_id": "CLM-EXP-002",
+      "seed": 53,
+      "branching_b": 3,
+      "escalation_policy": "non_monotone",
+      "tau_halt": 56,
+      "halt_bound_H": 208,
+      "bound_satisfied": false,
+      "impossibility_witness": true
+    },
+    {
+      "claim_id": "CLM-EXP-002",
+      "seed": 71,
+      "branching_b": 3,
+      "escalation_policy": "non_monotone",
+      "tau_halt": 53,
+      "halt_bound_H": 208,
+      "bound_satisfied": false,
+      "impossibility_witness": true
+    },
+    {
+      "claim_id": "CLM-EXP-002",
+      "seed": 11,
+      "branching_b": 4,
+      "escalation_policy": "monotone",
+      "tau_halt": 70,
+      "halt_bound_H": 336,
+      "bound_satisfied": true,
+      "impossibility_witness": false
+    },
+    {
+      "claim_id": "CLM-EXP-002",
+      "seed": 23,
+      "branching_b": 4,
+      "escalation_policy": "monotone",
+      "tau_halt": 68,
+      "halt_bound_H": 336,
+      "bound_satisfied": true,
+      "impossibility_witness": false
+    },
+    {
+      "claim_id": "CLM-EXP-002",
+      "seed": 37,
+      "branching_b": 4,
+      "escalation_policy": "monotone",
+      "tau_halt": 68,
+      "halt_bound_H": 336,
+      "bound_satisfied": true,
+      "impossibility_witness": false
+    },
+    {
+      "claim_id": "CLM-EXP-002",
+      "seed": 53,
+      "branching_b": 4,
+      "escalation_policy": "monotone",
+      "tau_halt": 70,
+      "halt_bound_H": 336,
+      "bound_satisfied": true,
+      "impossibility_witness": false
+    },
+    {
+      "claim_id": "CLM-EXP-002",
+      "seed": 71,
+      "branching_b": 4,
+      "escalation_policy": "monotone",
+      "tau_halt": 67,
+      "halt_bound_H": 336,
+      "bound_satisfied": true,
+      "impossibility_witness": false
+    },
+    {
+      "claim_id": "CLM-EXP-002",
+      "seed": 11,
+      "branching_b": 4,
+      "escalation_policy": "non_monotone",
+      "tau_halt": 72,
+      "halt_bound_H": 336,
+      "bound_satisfied": false,
+      "impossibility_witness": true
+    },
+    {
+      "claim_id": "CLM-EXP-002",
+      "seed": 23,
+      "branching_b": 4,
+      "escalation_policy": "non_monotone",
+      "tau_halt": 70,
+      "halt_bound_H": 336,
+      "bound_satisfied": false,
+      "impossibility_witness": true
+    },
+    {
+      "claim_id": "CLM-EXP-002",
+      "seed": 37,
+      "branching_b": 4,
+      "escalation_policy": "non_monotone",
+      "tau_halt": 70,
+      "halt_bound_H": 336,
+      "bound_satisfied": false,
+      "impossibility_witness": true
+    },
+    {
+      "claim_id": "CLM-EXP-002",
+      "seed": 53,
+      "branching_b": 4,
+      "escalation_policy": "non_monotone",
+      "tau_halt": 72,
+      "halt_bound_H": 336,
+      "bound_satisfied": false,
+      "impossibility_witness": true
+    },
+    {
+      "claim_id": "CLM-EXP-002",
+      "seed": 71,
+      "branching_b": 4,
+      "escalation_policy": "non_monotone",
+      "tau_halt": 69,
+      "halt_bound_H": 336,
+      "bound_satisfied": false,
+      "impossibility_witness": true
+    },
+    {
+      "claim_id": "CLM-EXP-002",
+      "seed": 11,
+      "branching_b": "inf",
+      "escalation_policy": "monotone",
+      "tau_halt": 70,
+      "halt_bound_H": -1,
+      "bound_satisfied": false,
+      "impossibility_witness": true
+    },
+    {
+      "claim_id": "CLM-EXP-002",
+      "seed": 23,
+      "branching_b": "inf",
+      "escalation_policy": "monotone",
+      "tau_halt": 68,
+      "halt_bound_H": -1,
+      "bound_satisfied": false,
+      "impossibility_witness": true
+    },
+    {
+      "claim_id": "CLM-EXP-002",
+      "seed": 37,
+      "branching_b": "inf",
+      "escalation_policy": "monotone",
+      "tau_halt": 68,
+      "halt_bound_H": -1,
+      "bound_satisfied": false,
+      "impossibility_witness": true
+    },
+    {
+      "claim_id": "CLM-EXP-002",
+      "seed": 53,
+      "branching_b": "inf",
+      "escalation_policy": "monotone",
+      "tau_halt": 70,
+      "halt_bound_H": -1,
+      "bound_satisfied": false,
+      "impossibility_witness": true
+    },
+    {
+      "claim_id": "CLM-EXP-002",
+      "seed": 71,
+      "branching_b": "inf",
+      "escalation_policy": "monotone",
+      "tau_halt": 67,
+      "halt_bound_H": -1,
+      "bound_satisfied": false,
+      "impossibility_witness": true
+    },
+    {
+      "claim_id": "CLM-EXP-002",
+      "seed": 11,
+      "branching_b": "inf",
+      "escalation_policy": "non_monotone",
+      "tau_halt": 72,
+      "halt_bound_H": -1,
+      "bound_satisfied": false,
+      "impossibility_witness": true
+    },
+    {
+      "claim_id": "CLM-EXP-002",
+      "seed": 23,
+      "branching_b": "inf",
+      "escalation_policy": "non_monotone",
+      "tau_halt": 70,
+      "halt_bound_H": -1,
+      "bound_satisfied": false,
+      "impossibility_witness": true
+    },
+    {
+      "claim_id": "CLM-EXP-002",
+      "seed": 37,
+      "branching_b": "inf",
+      "escalation_policy": "non_monotone",
+      "tau_halt": 70,
+      "halt_bound_H": -1,
+      "bound_satisfied": false,
+      "impossibility_witness": true
+    },
+    {
+      "claim_id": "CLM-EXP-002",
+      "seed": 53,
+      "branching_b": "inf",
+      "escalation_policy": "non_monotone",
+      "tau_halt": 72,
+      "halt_bound_H": -1,
+      "bound_satisfied": false,
+      "impossibility_witness": true
+    },
+    {
+      "claim_id": "CLM-EXP-002",
+      "seed": 71,
+      "branching_b": "inf",
+      "escalation_policy": "non_monotone",
+      "tau_halt": 69,
+      "halt_bound_H": -1,
+      "bound_satisfied": false,
+      "impossibility_witness": true
+    }
+  ]
+}

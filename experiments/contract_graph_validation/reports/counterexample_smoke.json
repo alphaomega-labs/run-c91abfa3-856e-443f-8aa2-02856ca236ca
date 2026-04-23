@@ -1,0 +1,11 @@
+{
+  "counterexamples": [
+    {
+      "claim_id": "CLM-EXP-001",
+      "witness_id": "CE1-11",
+      "violated_assumption": "adapter_closure",
+      "trace_steps": 4,
+      "note": "Adapter codomain leaves target precondition set."
+    }
+  ]
+}

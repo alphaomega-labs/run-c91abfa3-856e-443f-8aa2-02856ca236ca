@@ -1,0 +1,6 @@
+{
+  "admissibility_rate": 1.0,
+  "invariant_rate": 1.0,
+  "halt_bound": 56,
+  "simulated_halt_steps": 22
+}

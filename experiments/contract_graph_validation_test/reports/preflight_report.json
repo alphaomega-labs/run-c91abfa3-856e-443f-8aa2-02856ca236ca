@@ -1,0 +1,11 @@
+{
+  "status": "ok",
+  "snapshot_path": "experiments/contract_graph_validation_test/data/quarks_snapshot.json",
+  "smoke_artifacts": [
+    "experiments/contract_graph_validation_test/reports/theorem_audit_smoke.json",
+    "experiments/contract_graph_validation_test/reports/counterexample_smoke.json",
+    "experiments/contract_graph_validation_test/reports/policy_trace_smoke.json",
+    "experiments/contract_graph_validation_test/reports/domain_fit_smoke_report.md"
+  ],
+  "duration_sec": 0.001
+}

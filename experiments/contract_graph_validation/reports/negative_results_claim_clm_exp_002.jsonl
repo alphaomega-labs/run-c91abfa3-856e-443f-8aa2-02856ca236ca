@@ -1,0 +1,1 @@
+{"claim_id": "CLM-EXP-002", "result": "non_halting_risk", "detail": "Unbounded branching or non-monotone escalation yields impossibility witnesses."}

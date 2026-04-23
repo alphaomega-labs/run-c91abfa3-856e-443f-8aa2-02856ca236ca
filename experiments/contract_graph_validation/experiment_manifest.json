@@ -1,0 +1,63 @@
+{
+  "acquisition_budget_used_sec": null,
+  "acquisition_status": "resolved",
+  "code_paths": [
+    "experiments/run_experiments.py",
+    "experiments/src/adapters/quarks_graph_adapter.py",
+    "experiments/src/methods/contract_graph_theorems.py",
+    "experiments/src/symbolic/smt_sympy_audit.py",
+    "experiments/src/analysis/theorem_boundary_analysis.py",
+    "experiments/src/reporting/build_claim_reports.py",
+    "experiments/src/generators/counterexample_generator.py",
+    "experiments/src/generators/policy_trace_generator.py",
+    "experiments/src/external_patches/comparator_trace_adapters.patch"
+  ],
+  "config_paths": [
+    "experiments/configs/default.json"
+  ],
+  "dataset_resolution_log_path": "experiments/contract_graph_validation/reports/dataset_resolution_log.json",
+  "entrypoint_path": "experiments/run_experiments.py",
+  "excluded_roots": [
+    ".codex",
+    ".git",
+    ".mypy_cache",
+    ".pytest_cache",
+    ".ruff_cache",
+    ".venv",
+    "venv",
+    "__pycache__",
+    "node_modules"
+  ],
+  "experiment_manifest_path": "experiments/contract_graph_validation/experiment_manifest.json",
+  "lint_commands": [
+    "ruff check experiments/src experiments/tests experiments/run_experiments.py"
+  ],
+  "output_dir": "experiments/contract_graph_validation",
+  "package_root": "experiments/src",
+  "preflight_commands": [
+    "python experiments/run_experiments.py --stage preflight --config experiments/configs/default.json"
+  ],
+  "preflight_report_path": "experiments/contract_graph_validation/reports/preflight_report.json",
+  "readme_path": "experiments/README.md",
+  "report_paths": [
+    "/app/outputs/runs/c91abfa3-856e-443f-8aa2-02856ca236ca/workspace/experiments/contract_graph_validation/reports/sympy_report.json",
+    "/app/outputs/runs/c91abfa3-856e-443f-8aa2-02856ca236ca/workspace/experiments/contract_graph_validation/reports/sympy_report.md",
+    "experiments/contract_graph_validation/experiment_manifest.json",
+    "experiments/contract_graph_validation/reports/dataset_resolution_log.json",
+    "experiments/contract_graph_validation/reports/preflight_report.json",
+    "experiments/contract_graph_validation/reports/results_summary.json",
+    "experiments/contract_graph_validation/reports/sympy_report.json",
+    "experiments/contract_graph_validation/reports/sympy_report.md"
+  ],
+  "results_summary_path": "experiments/contract_graph_validation/reports/results_summary.json",
+  "run_commands": [
+    "python experiments/run_experiments.py --stage full --config experiments/configs/default.json"
+  ],
+  "support_artifact_paths": [],
+  "test_commands": [
+    "pytest experiments/tests/test_preflight_contract_graph.py"
+  ],
+  "test_paths": [
+    "experiments/tests/test_preflight_contract_graph.py"
+  ]
+}

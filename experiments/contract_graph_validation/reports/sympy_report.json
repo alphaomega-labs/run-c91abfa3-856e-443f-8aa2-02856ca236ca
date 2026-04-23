@@ -1,0 +1,22 @@
+{
+  "checks": [
+    {
+      "claim_id": "CLM-EXP-002",
+      "check_id": "bound_formula",
+      "status": "pass",
+      "detail": "H(n,b,d) = Piecewise((n*(d + 1), Eq(b, 1)), (n*(b**(d + 1) - 1)/(b - 1), True))"
+    },
+    {
+      "claim_id": "CLM-EXP-001",
+      "check_id": "ce1_adapter_violation",
+      "status": "pass",
+      "detail": "Witness q=-1, p=2 violates adapter-closure implication Implies(q <= 0, p <= 0)"
+    },
+    {
+      "claim_id": "CLM-EXP-003",
+      "check_id": "regime_filter_fail_open",
+      "status": "pass",
+      "detail": "Fail-open corresponds to out-of-regime condition: Ne(mode, 0)"
+    }
+  ]
+}

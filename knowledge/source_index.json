@@ -1,0 +1,1444 @@
+{
+  "source_count": 42,
+  "generated_from": "knowledge/refs.jsonl",
+  "records": [
+    {
+      "id": "S001",
+      "title": "PaperOrchestra: A Multi-Agent Framework for Automated AI Research Paper Writing",
+      "url": "https://arxiv.org/abs/2604.05018",
+      "source_type": "paper",
+      "citation": "Wang, Y., Wang, X., Zheng, L., Li, I., & Chen, D. (2026). PaperOrchestra: A Multi-Agent Framework for Automated AI Research Paper Writing. arXiv:2604.05018.",
+      "year": 2026,
+      "authors": [
+        "Song, Yiwen",
+        "Song, Yale",
+        "Pfister, Tomas",
+        "Yoon, Jinsung",
+        "Yijie Wang",
+        "Xingyao Wang"
+      ],
+      "summary": "Introduces a multi-agent writing pipeline for transforming research artifacts into submission-ready papers with structured coordination, evaluation, and citation workflows.",
+      "assumptions": [
+        "Input pre-writing bundle includes decontextualized idea summaries and experimental logs.",
+        "Evaluation relies on pairwise human preference judgments with anonymized outputs.",
+        "Agent decomposition improves manuscript quality versus monolithic baselines.",
+        "LLM-based judges provide stable relative ranking under controlled prompts.",
+        "Submission-ready quality can be operationalized with structured section-level constraints and citation checks.",
+        "Agent decomposition improves long-horizon manuscript production reliability."
+      ],
+      "contributions": [
+        "Introduces PaperOrchestra, a multi-agent framework for automated full-paper drafting from unstructured research materials.",
+        "Introduces PaperWritingBench with reverse-engineered materials from top-tier AI papers.",
+        "Provides human and automated evaluation showing large absolute quality margins over baselines.",
+        "Defines a multi-agent orchestration architecture for automated manuscript generation.",
+        "Provides benchmarking and human-evaluation protocol for paper-quality assessment.",
+        "Integrates citation retrieval/verification with writing-time control."
+      ],
+      "claims": [
+        "Specialized agent orchestration improves literature synthesis and overall manuscript quality relative to autonomous baselines.",
+        "Parallelized generation flow can transform sparse and dense draft inputs into submission-ready manuscripts.",
+        "Multi-agent orchestration outperforms simpler baselines on manuscript quality metrics.",
+        "Automated and human evaluations show strong correlation for overall quality.",
+        "Structured orchestration improves reliability of end-to-end drafting."
+      ],
+      "conclusions": [
+        "Structured multi-agent writing pipelines can materially improve end-to-end research writing quality.",
+        "Role-specialized agents and strict process controls improve autonomous scientific writing outcomes."
+      ],
+      "limitations": [
+        "Benchmarks and evaluators may still reflect publication-style priors and not all scientific domains.",
+        "Quality gains depend on robustness of upstream materials and retrieval quality.",
+        "Results depend on specific model families and benchmark setup."
+      ],
+      "future_work": [
+        "Extend evaluation beyond AI-paper domains and longer multi-cycle research settings.",
+        "Improve verifier loops for citation grounding and factual robustness.",
+        "Extend to broader scientific domains and stronger grounding/verification loops."
+      ],
+      "key_equations": [
+        "VERTEX-like ranking objective is instantiated as pairwise quality comparison over generated manuscripts with win-rate margin metrics: m = wins(system) - wins(baseline), evaluated on human pairwise judgments.",
+        "Pipeline state definition from the paper prose can be represented as S = (I, E, T, G), where I=Idea Summary, E=Experimental Log, T=LaTeX template, G=conference guidelines, and manuscript M is produced by multi-agent transform f(S).",
+        "Side-by-side quality comparison objective over paired manuscripts with judge consistency validation."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "Specialized agent orchestration improves literature synthesis and overall manuscript quality relative to autonomous baselines."
+        },
+        {
+          "atom_type": "parameter",
+          "locator": "knowledge/text/2604.05018.txt:2016-2023",
+          "content": "Evaluator temperatures include 0.75 (quality), 0.0 (side-by-side reproducibility), and GPT-5 fixed 1.0."
+        },
+        {
+          "atom_type": "procedure",
+          "locator": "knowledge/text/2604.05018.txt:967-1045",
+          "content": "Human evaluation uses 11 AI researchers over 40 sampled papers with 180 paired comparisons."
+        }
+      ]
+    },
+    {
+      "id": "S002",
+      "title": "SymbolicAI: A framework for logic-based approaches combining generative models and solvers",
+      "url": "https://arxiv.org/abs/2402.00854",
+      "source_type": "paper",
+      "citation": "SymbolicAI: A framework for logic-based approaches combining generative models and solvers (2024). arXiv. https://arxiv.org/abs/2402.00854",
+      "year": 2024,
+      "authors": [
+        "Dinu, Marius-Constantin",
+        "Leoveanu-Condrei, Claudiu",
+        "Holzleitner, Markus",
+        "Zellinger, Werner",
+        "Hochreiter, Sepp",
+        "Sebastian Rudolph"
+      ],
+      "summary": "Presents a neuro-symbolic framework integrating LLMs with formal tools/solvers and defines the VERTEX protocol for evaluating complex computational workflows.",
+      "assumptions": [
+        "LLMs can act as semantic parsers over natural and formal language instructions.",
+        "External symbolic/differentiable solvers are available and callable during execution.",
+        "Quality of graph execution can be evaluated by relational trajectory similarity metrics.",
+        "Embedding-space similarity is an adequate proxy for workflow output quality.",
+        "Graph-based decomposition captures meaningful stages of multi-step generation.",
+        "Kernel normalization can stabilize cross-task comparisons."
+      ],
+      "contributions": [
+        "Presents SymbolicAI framework unifying generative models with classical and differentiable solvers.",
+        "Defines compositional operations for multi-step, multi-modal workflow execution.",
+        "Introduces benchmark and VERTEX-style trajectory quality score for workflow evaluation.",
+        "Introduces VERTEX evaluation protocol for computational graphs.",
+        "Benchmarks workflow-level model capability across five task categories.",
+        "Bridges LLM generation with symbolic solver ecosystems."
+      ],
+      "claims": [
+        "Neuro-symbolic composition improves controllability and explainability of complex LLM workflows.",
+        "Constraint-aware operation chains support robust tool and solver integration.",
+        "Workflow-centric evaluation reveals capability patterns hidden by single-step benchmarks.",
+        "Neuro-symbolic tooling broadens controllable reasoning pipelines.",
+        "Trajectory-level scoring can serve as reward signal for optimization."
+      ],
+      "conclusions": [
+        "A modular neuro-symbolic layer can connect LLM reasoning with formal solver ecosystems.",
+        "Graph-structured evaluation and solver integration are useful for robust multi-step LLM systems."
+      ],
+      "limitations": [
+        "Context-size constraints and chunking can degrade shared-context reasoning across steps.",
+        "Pipeline quality remains sensitive to parser fidelity and solver interface design.",
+        "Metric behavior depends on embedding model/kernel and benchmark construction."
+      ],
+      "future_work": [
+        "Expand benchmark breadth and solver coverage for broader reasoning workloads.",
+        "Improve memory and streaming abstractions for long-horizon execution.",
+        "Extend benchmark/task families and domain-specific similarity operators."
+      ],
+      "key_equations": [
+        "Compositional neuro-symbolic pipeline can be viewed as g = o_n \\circ ... \\circ o_1 over polymorphic operations, where each o_i may dispatch to differentiable or symbolic solver backends.",
+        "Constraint-guided execution is represented as solve(phi) subject to C, where C is a list of constraints checked after semantic parsing to executable form.",
+        "VERTEX score: normalized similarity-based aggregation over generative trajectories."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "Neuro-symbolic composition improves controllability and explainability of complex LLM workflows."
+        },
+        {
+          "atom_type": "parameter",
+          "locator": "knowledge/text/2402.00854.txt:728-760",
+          "content": "Embedding model is all-mpnet-base-v2 with Gaussian-kernel similarity and [0,1] normalization."
+        },
+        {
+          "atom_type": "procedure",
+          "locator": "knowledge/text/2402.00854.txt:898-941",
+          "content": "Algorithm 1 VERTEX protocol evaluates generative trajectories via node-level embedding similarity aggregation."
+        }
+      ]
+    },
+    {
+      "id": "S003",
+      "title": "AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation",
+      "url": "https://arxiv.org/abs/2308.08155",
+      "source_type": "paper",
+      "citation": "AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation (2023). arXiv. https://arxiv.org/abs/2308.08155",
+      "year": 2023,
+      "authors": [
+        "Wu, Qingyun",
+        "Bansal, Gagan",
+        "Zhang, Jieyu",
+        "Wu, Yiran",
+        "Li, Beibin",
+        "Zhu, Erkang"
+      ],
+      "summary": "Abstract page for arXiv paper 2308.08155: AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation",
+      "contributions": [
+        "Abstract page for arXiv paper 2308."
+      ],
+      "claims": [
+        "Abstract page for arXiv paper 2308."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "Abstract page for arXiv paper 2308."
+        }
+      ]
+    },
+    {
+      "id": "S004",
+      "title": "MetaGPT: Meta Programming for A Multi-Agent Collaborative Framework",
+      "url": "https://arxiv.org/abs/2308.00352",
+      "source_type": "paper",
+      "citation": "MetaGPT: Meta Programming for A Multi-Agent Collaborative Framework (2023). arXiv. https://arxiv.org/abs/2308.00352",
+      "year": 2023,
+      "authors": [
+        "Hong, Sirui",
+        "Zhuge, Mingchen",
+        "Chen, Jiaqi",
+        "Zheng, Xiawu",
+        "Cheng, Yuheng",
+        "Zhang, Ceyao"
+      ],
+      "summary": "Abstract page for arXiv paper 2308.00352: MetaGPT: Meta Programming for A Multi-Agent Collaborative Framework",
+      "contributions": [
+        "Abstract page for arXiv paper 2308."
+      ],
+      "claims": [
+        "Abstract page for arXiv paper 2308."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "Abstract page for arXiv paper 2308."
+        }
+      ]
+    },
+    {
+      "id": "S005",
+      "title": "ChatDev: Communicative Agents for Software Development",
+      "url": "https://arxiv.org/abs/2307.07924",
+      "source_type": "paper",
+      "citation": "ChatDev: Communicative Agents for Software Development (2023). arXiv. https://arxiv.org/abs/2307.07924",
+      "year": 2023,
+      "authors": [
+        "Qian, Chen",
+        "Liu, Wei",
+        "Liu, Hongzhang",
+        "Chen, Nuo",
+        "Dang, Yufan",
+        "Li, Jiahao"
+      ],
+      "summary": "Abstract page for arXiv paper 2307.07924: ChatDev: Communicative Agents for Software Development",
+      "contributions": [
+        "Abstract page for arXiv paper 2307."
+      ],
+      "claims": [
+        "Abstract page for arXiv paper 2307."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "Abstract page for arXiv paper 2307."
+        }
+      ]
+    },
+    {
+      "id": "S006",
+      "title": "CAMEL: Communicative Agents for \"Mind\" Exploration of Large Language Model Society",
+      "url": "https://arxiv.org/abs/2303.17760",
+      "source_type": "paper",
+      "citation": "CAMEL: Communicative Agents for \"Mind\" Exploration of Large Language Model Society (2023). arXiv. https://arxiv.org/abs/2303.17760",
+      "year": 2023,
+      "authors": [
+        "Li, Guohao",
+        "Hammoud, Hasan Abed Al Kader",
+        "Itani, Hani",
+        "Khizbullin, Dmitrii",
+        "Ghanem, Bernard"
+      ],
+      "summary": "Abstract page for arXiv paper 2303.17760: CAMEL: Communicative Agents for \"Mind\" Exploration of Large Language Model Society",
+      "contributions": [
+        "Abstract page for arXiv paper 2303."
+      ],
+      "claims": [
+        "Abstract page for arXiv paper 2303."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "Abstract page for arXiv paper 2303."
+        }
+      ]
+    },
+    {
+      "id": "S007",
+      "title": "AgentVerse: Facilitating Multi-Agent Collaboration and Exploring Emergent Behaviors",
+      "url": "https://arxiv.org/abs/2308.10848",
+      "source_type": "paper",
+      "citation": "AgentVerse: Facilitating Multi-Agent Collaboration and Exploring Emergent Behaviors (2023). arXiv. https://arxiv.org/abs/2308.10848",
+      "year": 2023,
+      "authors": [
+        "Chen, Weize",
+        "Su, Yusheng",
+        "Zuo, Jingwei",
+        "Yang, Cheng",
+        "Yuan, Chenfei",
+        "Chan, Chi-Min"
+      ],
+      "summary": "Abstract page for arXiv paper 2308.10848: AgentVerse: Facilitating Multi-Agent Collaboration and Exploring Emergent Behaviors",
+      "contributions": [
+        "Abstract page for arXiv paper 2308."
+      ],
+      "claims": [
+        "Abstract page for arXiv paper 2308."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "Abstract page for arXiv paper 2308."
+        }
+      ]
+    },
+    {
+      "id": "S008",
+      "title": "BOLAA: Benchmarking and Orchestrating LLM-augmented Autonomous Agents",
+      "url": "https://arxiv.org/abs/2308.05960",
+      "source_type": "paper",
+      "citation": "BOLAA: Benchmarking and Orchestrating LLM-augmented Autonomous Agents (2023). arXiv. https://arxiv.org/abs/2308.05960",
+      "year": 2023,
+      "authors": [
+        "Liu, Zhiwei",
+        "Yao, Weiran",
+        "Zhang, Jianguo",
+        "Xue, Le",
+        "Heinecke, Shelby",
+        "Murthy, Rithesh"
+      ],
+      "summary": "Abstract page for arXiv paper 2308.05960: BOLAA: Benchmarking and Orchestrating LLM-augmented Autonomous Agents",
+      "contributions": [
+        "Abstract page for arXiv paper 2308."
+      ],
+      "claims": [
+        "Abstract page for arXiv paper 2308."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "Abstract page for arXiv paper 2308."
+        }
+      ]
+    },
+    {
+      "id": "S009",
+      "title": "AgentBench: Evaluating LLMs as Agents",
+      "url": "https://arxiv.org/abs/2308.03688",
+      "source_type": "paper",
+      "citation": "AgentBench: Evaluating LLMs as Agents (2023). arXiv. https://arxiv.org/abs/2308.03688",
+      "year": 2023,
+      "authors": [
+        "Liu, Xiao",
+        "Yu, Hao",
+        "Zhang, Hanchen",
+        "Xu, Yifan",
+        "Lei, Xuanyu",
+        "Lai, Hanyu"
+      ],
+      "summary": "Abstract page for arXiv paper 2308.03688: AgentBench: Evaluating LLMs as Agents",
+      "contributions": [
+        "Abstract page for arXiv paper 2308."
+      ],
+      "claims": [
+        "Abstract page for arXiv paper 2308."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "Abstract page for arXiv paper 2308."
+        }
+      ]
+    },
+    {
+      "id": "S010",
+      "title": "WebArena: A Realistic Web Environment for Building Autonomous Agents",
+      "url": "https://arxiv.org/abs/2307.13854",
+      "source_type": "paper",
+      "citation": "WebArena: A Realistic Web Environment for Building Autonomous Agents (2023). arXiv. https://arxiv.org/abs/2307.13854",
+      "year": 2023,
+      "authors": [
+        "Zhou, Shuyan",
+        "Xu, Frank F.",
+        "Zhu, Hao",
+        "Zhou, Xuhui",
+        "Lo, Robert",
+        "Sridhar, Abishek"
+      ],
+      "summary": "Abstract page for arXiv paper 2307.13854: WebArena: A Realistic Web Environment for Building Autonomous Agents",
+      "contributions": [
+        "Abstract page for arXiv paper 2307."
+      ],
+      "claims": [
+        "Abstract page for arXiv paper 2307."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "Abstract page for arXiv paper 2307."
+        }
+      ]
+    },
+    {
+      "id": "S011",
+      "title": "SWE-bench: Can Language Models Resolve Real-World GitHub Issues?",
+      "url": "https://arxiv.org/abs/2310.06770",
+      "source_type": "paper",
+      "citation": "SWE-bench: Can Language Models Resolve Real-World GitHub Issues? (2023). arXiv. https://arxiv.org/abs/2310.06770",
+      "year": 2023,
+      "authors": [
+        "Jimenez, Carlos E.",
+        "Yang, John",
+        "Wettig, Alexander",
+        "Yao, Shunyu",
+        "Pei, Kexin",
+        "Press, Ofir"
+      ],
+      "summary": "Abstract page for arXiv paper 2310.06770: SWE-bench: Can Language Models Resolve Real-World GitHub Issues?",
+      "contributions": [
+        "Abstract page for arXiv paper 2310."
+      ],
+      "claims": [
+        "Abstract page for arXiv paper 2310."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "Abstract page for arXiv paper 2310."
+        }
+      ]
+    },
+    {
+      "id": "S012",
+      "title": "Tree of Thoughts: Deliberate Problem Solving with Large Language Models",
+      "url": "https://arxiv.org/abs/2305.10601",
+      "source_type": "paper",
+      "citation": "Tree of Thoughts: Deliberate Problem Solving with Large Language Models (2023). arXiv. https://arxiv.org/abs/2305.10601",
+      "year": 2023,
+      "authors": [
+        "Yao, Shunyu",
+        "Yu, Dian",
+        "Zhao, Jeffrey",
+        "Shafran, Izhak",
+        "Griffiths, Thomas L.",
+        "Cao, Yuan"
+      ],
+      "summary": "Abstract page for arXiv paper 2305.10601: Tree of Thoughts: Deliberate Problem Solving with Large Language Models",
+      "contributions": [
+        "Abstract page for arXiv paper 2305."
+      ],
+      "claims": [
+        "Abstract page for arXiv paper 2305."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "Abstract page for arXiv paper 2305."
+        }
+      ]
+    },
+    {
+      "id": "S013",
+      "title": "Voyager: An Open-Ended Embodied Agent with Large Language Models",
+      "url": "https://arxiv.org/abs/2305.16291",
+      "source_type": "paper",
+      "citation": "Voyager: An Open-Ended Embodied Agent with Large Language Models (2023). arXiv. https://arxiv.org/abs/2305.16291",
+      "year": 2023,
+      "authors": [
+        "Wang, Guanzhi",
+        "Xie, Yuqi",
+        "Jiang, Yunfan",
+        "Mandlekar, Ajay",
+        "Xiao, Chaowei",
+        "Zhu, Yuke"
+      ],
+      "summary": "Abstract page for arXiv paper 2305.16291: Voyager: An Open-Ended Embodied Agent with Large Language Models",
+      "contributions": [
+        "Abstract page for arXiv paper 2305."
+      ],
+      "claims": [
+        "Abstract page for arXiv paper 2305."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "Abstract page for arXiv paper 2305."
+        }
+      ]
+    },
+    {
+      "id": "S014",
+      "title": "Plan-and-Solve Prompting: Improving Zero-Shot Chain-of-Thought Reasoning by Large Language Models",
+      "url": "https://arxiv.org/abs/2305.04091",
+      "source_type": "paper",
+      "citation": "Plan-and-Solve Prompting: Improving Zero-Shot Chain-of-Thought Reasoning by Large Language Models (2023). arXiv. https://arxiv.org/abs/2305.04091",
+      "year": 2023,
+      "authors": [
+        "Wang, Lei",
+        "Xu, Wanyu",
+        "Lan, Yihuai",
+        "Hu, Zhiqiang",
+        "Lan, Yunshi",
+        "Lee, Roy Ka-Wei"
+      ],
+      "summary": "Abstract page for arXiv paper 2305.04091: Plan-and-Solve Prompting: Improving Zero-Shot Chain-of-Thought Reasoning by Large Language Models",
+      "contributions": [
+        "Abstract page for arXiv paper 2305."
+      ],
+      "claims": [
+        "Abstract page for arXiv paper 2305."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "Abstract page for arXiv paper 2305."
+        }
+      ]
+    },
+    {
+      "id": "S015",
+      "title": "Reflexion: Language Agents with Verbal Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2303.11366",
+      "source_type": "paper",
+      "citation": "Reflexion: Language Agents with Verbal Reinforcement Learning (2023). arXiv. https://arxiv.org/abs/2303.11366",
+      "year": 2023,
+      "authors": [
+        "Shinn, Noah",
+        "Cassano, Federico",
+        "Berman, Edward",
+        "Gopinath, Ashwin",
+        "Narasimhan, Karthik",
+        "Yao, Shunyu"
+      ],
+      "summary": "Abstract page for arXiv paper 2303.11366: Reflexion: Language Agents with Verbal Reinforcement Learning",
+      "contributions": [
+        "Abstract page for arXiv paper 2303."
+      ],
+      "claims": [
+        "Abstract page for arXiv paper 2303."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "Abstract page for arXiv paper 2303."
+        }
+      ]
+    },
+    {
+      "id": "S016",
+      "title": "Toolformer: Language Models Can Teach Themselves to Use Tools",
+      "url": "https://arxiv.org/abs/2302.04761",
+      "source_type": "paper",
+      "citation": "Toolformer: Language Models Can Teach Themselves to Use Tools (2023). arXiv. https://arxiv.org/abs/2302.04761",
+      "year": 2023,
+      "authors": [
+        "Schick, Timo",
+        "Dwivedi-Yu, Jane",
+        "Dess\u00ec, Roberto",
+        "Raileanu, Roberta",
+        "Lomeli, Maria",
+        "Zettlemoyer, Luke"
+      ],
+      "summary": "Abstract page for arXiv paper 2302.04761: Toolformer: Language Models Can Teach Themselves to Use Tools",
+      "contributions": [
+        "Abstract page for arXiv paper 2302."
+      ],
+      "claims": [
+        "Abstract page for arXiv paper 2302."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "Abstract page for arXiv paper 2302."
+        }
+      ]
+    },
+    {
+      "id": "S017",
+      "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+      "url": "https://arxiv.org/abs/2210.03629",
+      "source_type": "paper",
+      "citation": "ReAct: Synergizing Reasoning and Acting in Language Models (2022). arXiv. https://arxiv.org/abs/2210.03629",
+      "year": 2022,
+      "authors": [
+        "Yao, Shunyu",
+        "Zhao, Jeffrey",
+        "Yu, Dian",
+        "Du, Nan",
+        "Shafran, Izhak",
+        "Narasimhan, Karthik"
+      ],
+      "summary": "Abstract page for arXiv paper 2210.03629: ReAct: Synergizing Reasoning and Acting in Language Models",
+      "contributions": [
+        "Abstract page for arXiv paper 2210."
+      ],
+      "claims": [
+        "Abstract page for arXiv paper 2210."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "Abstract page for arXiv paper 2210."
+        }
+      ]
+    },
+    {
+      "id": "S018",
+      "title": "Self-Refine: Iterative Refinement with Self-Feedback",
+      "url": "https://arxiv.org/abs/2303.17651",
+      "source_type": "paper",
+      "citation": "Self-Refine: Iterative Refinement with Self-Feedback (2023). arXiv. https://arxiv.org/abs/2303.17651",
+      "year": 2023,
+      "authors": [
+        "Madaan, Aman",
+        "Tandon, Niket",
+        "Gupta, Prakhar",
+        "Hallinan, Skyler",
+        "Gao, Luyu",
+        "Wiegreffe, Sarah"
+      ],
+      "summary": "Abstract page for arXiv paper 2303.17651: Self-Refine: Iterative Refinement with Self-Feedback",
+      "contributions": [
+        "Abstract page for arXiv paper 2303."
+      ],
+      "claims": [
+        "Abstract page for arXiv paper 2303."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "Abstract page for arXiv paper 2303."
+        }
+      ]
+    },
+    {
+      "id": "S019",
+      "title": "DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines",
+      "url": "https://arxiv.org/abs/2310.03714",
+      "source_type": "paper",
+      "citation": "DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines (2023). arXiv. https://arxiv.org/abs/2310.03714",
+      "year": 2023,
+      "authors": [
+        "Khattab, Omar",
+        "Singhvi, Arnav",
+        "Maheshwari, Paridhi",
+        "Zhang, Zhiyuan",
+        "Santhanam, Keshav",
+        "Vardhamanan, Sri"
+      ],
+      "summary": "Abstract page for arXiv paper 2310.03714: DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines",
+      "contributions": [
+        "Abstract page for arXiv paper 2310."
+      ],
+      "claims": [
+        "Abstract page for arXiv paper 2310."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "Abstract page for arXiv paper 2310."
+        }
+      ]
+    },
+    {
+      "id": "S020",
+      "title": "Scaling Large Language Model-based Multi-Agent Collaboration",
+      "url": "https://arxiv.org/abs/2406.07155",
+      "source_type": "paper",
+      "citation": "Scaling Large Language Model-based Multi-Agent Collaboration (2024). arXiv. https://arxiv.org/abs/2406.07155",
+      "year": 2024,
+      "authors": [
+        "Qian, Chen",
+        "Xie, Zihao",
+        "Wang, YiFei",
+        "Liu, Wei",
+        "Zhu, Kunlun",
+        "Xia, Hanchen"
+      ],
+      "summary": "Abstract page for arXiv paper 2406.07155: Scaling Large Language Model-based Multi-Agent Collaboration",
+      "contributions": [
+        "Abstract page for arXiv paper 2406."
+      ],
+      "claims": [
+        "Abstract page for arXiv paper 2406."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "Abstract page for arXiv paper 2406."
+        }
+      ]
+    },
+    {
+      "id": "S021",
+      "title": "From LLM Reasoning to Autonomous AI Agents: A Comprehensive Review",
+      "url": "https://arxiv.org/abs/2504.19678",
+      "source_type": "paper",
+      "citation": "From LLM Reasoning to Autonomous AI Agents: A Comprehensive Review (2025). arXiv. https://arxiv.org/abs/2504.19678",
+      "year": 2025,
+      "authors": [
+        "Ferrag, Mohamed Amine",
+        "Tihanyi, Norbert",
+        "Debbah, Merouane"
+      ],
+      "summary": "Abstract page for arXiv paper 2504.19678: From LLM Reasoning to Autonomous AI Agents: A Comprehensive Review",
+      "contributions": [
+        "Abstract page for arXiv paper 2504."
+      ],
+      "claims": [
+        "Abstract page for arXiv paper 2504."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "Abstract page for arXiv paper 2504."
+        }
+      ]
+    },
+    {
+      "id": "S022",
+      "title": "Balancing Autonomy and Alignment: A Multi-Dimensional Taxonomy for Autonomous LLM-powered Multi-Agent Architectures",
+      "url": "https://arxiv.org/abs/2310.03659",
+      "source_type": "paper",
+      "citation": "Balancing Autonomy and Alignment: A Multi-Dimensional Taxonomy for Autonomous LLM-powered Multi-Agent Architectures (2023). arXiv. https://arxiv.org/abs/2310.03659",
+      "year": 2023,
+      "authors": [
+        "H\u00e4ndler, Thorsten"
+      ],
+      "summary": "Abstract page for arXiv paper 2310.03659: Balancing Autonomy and Alignment: A Multi-Dimensional Taxonomy for Autonomous LLM-powered Multi-Agent Architectures",
+      "contributions": [
+        "Abstract page for arXiv paper 2310."
+      ],
+      "claims": [
+        "Abstract page for arXiv paper 2310."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "Abstract page for arXiv paper 2310."
+        }
+      ]
+    },
+    {
+      "id": "S023",
+      "title": "Applying 'design by contract'",
+      "url": "https://doi.org/10.1109/2.161279",
+      "source_type": "paper",
+      "citation": "Applying 'design by contract' (1992). IEEE Computer. https://doi.org/10.1109/2.161279",
+      "year": 1992,
+      "authors": [
+        "B. Meyer"
+      ],
+      "summary": "This source contributes concepts relevant to Applying 'design by contract' and is included for orchestration, verification, or contract-theoretic grounding.",
+      "contributions": [
+        "This source contributes concepts relevant to Applying 'design by contract' and is included for orchestration, verification, or contract-theoretic grounding."
+      ],
+      "claims": [
+        "This source contributes concepts relevant to Applying 'design by contract' and is included for orchestration, verification, or contract-theoretic grounding."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "This source contributes concepts relevant to Applying 'design by contract' and is included for orchestration, verification, or contract-theoretic grounding."
+        }
+      ]
+    },
+    {
+      "id": "S024",
+      "title": "Design by contract: the lessons of Ariane",
+      "url": "https://doi.org/10.1109/2.562936",
+      "source_type": "paper",
+      "citation": "Design by contract: the lessons of Ariane (1997). IEEE Computer. https://doi.org/10.1109/2.562936",
+      "year": 1997,
+      "authors": [
+        "J.-M. Jazequel",
+        "B. Meyer"
+      ],
+      "summary": "This source contributes concepts relevant to Design by contract: the lessons of Ariane and is included for orchestration, verification, or contract-theoretic grounding.",
+      "contributions": [
+        "This source contributes concepts relevant to Design by contract: the lessons of Ariane and is included for orchestration, verification, or contract-theoretic grounding."
+      ],
+      "claims": [
+        "This source contributes concepts relevant to Design by contract: the lessons of Ariane and is included for orchestration, verification, or contract-theoretic grounding."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "This source contributes concepts relevant to Design by contract: the lessons of Ariane and is included for orchestration, verification, or contract-theoretic grounding."
+        }
+      ]
+    },
+    {
+      "id": "S025",
+      "title": "Contracts for higher-order functions",
+      "url": "https://doi.org/10.1145/581478.581484",
+      "source_type": "paper",
+      "citation": "Contracts for higher-order functions (2002). ICFP. https://doi.org/10.1145/581478.581484",
+      "year": 2002,
+      "authors": [
+        "Robert Bruce Findler",
+        "Matthias Felleisen"
+      ],
+      "summary": "This source contributes concepts relevant to Contracts for higher-order functions and is included for orchestration, verification, or contract-theoretic grounding.",
+      "contributions": [
+        "This source contributes concepts relevant to Contracts for higher-order functions and is included for orchestration, verification, or contract-theoretic grounding."
+      ],
+      "claims": [
+        "This source contributes concepts relevant to Contracts for higher-order functions and is included for orchestration, verification, or contract-theoretic grounding."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "This source contributes concepts relevant to Contracts for higher-order functions and is included for orchestration, verification, or contract-theoretic grounding."
+        }
+      ]
+    },
+    {
+      "id": "S026",
+      "title": "An axiomatic basis for computer programming",
+      "url": "https://doi.org/10.1145/363235.363259",
+      "source_type": "paper",
+      "citation": "An axiomatic basis for computer programming (1969). Communications of the ACM. https://doi.org/10.1145/363235.363259",
+      "year": 1969,
+      "authors": [
+        "C. A. R. Hoare"
+      ],
+      "summary": "In this paper an attempt is made to explore the logical foundations of computer programming by use of techniques which were first applied in the study of geometry and have later been extended to other branches of mathematics. This involves the elucidation of sets of axioms and rules of inference which can be used in pr...",
+      "assumptions": [
+        "Program semantics can be reasoned via axioms/rules over pre/postconditions.",
+        "Assertions are interpreted in a classical logical state model."
+      ],
+      "contributions": [
+        "Introduces axiomatic program logic (Hoare logic) for proving partial correctness."
+      ],
+      "claims": [
+        "Formal proof rules can verify program behavior independent of machine execution traces."
+      ],
+      "conclusions": [
+        "Axiom systems provide a foundation for machine-independent reasoning about programs."
+      ],
+      "limitations": [
+        "Original system addresses partial correctness and depends on suitable loop invariants."
+      ],
+      "future_work": [
+        "Extend rule systems and mechanization for richer language constructs."
+      ],
+      "key_equations": [
+        "Hoare triple: {P} C {Q}, with P and Q predicates over program states and C a command."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "Formal proof rules can verify program behavior independent of machine execution traces."
+        }
+      ]
+    },
+    {
+      "id": "S027",
+      "title": "Time, clocks, and the ordering of events in a distributed system",
+      "url": "https://doi.org/10.1145/359545.359563",
+      "source_type": "paper",
+      "citation": "Time, clocks, and the ordering of events in a distributed system (1978). Communications of the ACM. https://doi.org/10.1145/359545.359563",
+      "year": 1978,
+      "authors": [
+        "Leslie Lamport"
+      ],
+      "summary": "The concept of one event happening before another in a distributed system is examined, and is shown to define a partial ordering of the events. A distributed algorithm is given for synchronizing a system of logical clocks which can be used to totally order the events. The use of the total ordering is illustrated with a...",
+      "contributions": [
+        "The concept of one event happening before another in a distributed system is examined, and is shown to define a partial ordering of the events."
+      ],
+      "claims": [
+        "The concept of one event happening before another in a distributed system is examined, and is shown to define a partial ordering of the events."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "The concept of one event happening before another in a distributed system is examined, and is shown to define a partial ordering of the events."
+        }
+      ]
+    },
+    {
+      "id": "S028",
+      "title": "The temporal logic of programs",
+      "url": "https://doi.org/10.1109/SFCS.1977.32",
+      "source_type": "paper",
+      "citation": "The temporal logic of programs (1977). FOCS. https://doi.org/10.1109/SFCS.1977.32",
+      "year": 1977,
+      "authors": [
+        "Amir Pnueli"
+      ],
+      "summary": "This source contributes concepts relevant to The temporal logic of programs and is included for orchestration, verification, or contract-theoretic grounding.",
+      "contributions": [
+        "This source contributes concepts relevant to The temporal logic of programs and is included for orchestration, verification, or contract-theoretic grounding."
+      ],
+      "claims": [
+        "This source contributes concepts relevant to The temporal logic of programs and is included for orchestration, verification, or contract-theoretic grounding."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "This source contributes concepts relevant to The temporal logic of programs and is included for orchestration, verification, or contract-theoretic grounding."
+        }
+      ]
+    },
+    {
+      "id": "S029",
+      "title": "A theory of timed automata",
+      "url": "https://doi.org/10.1016/0304-3975(94)90010-8",
+      "source_type": "paper",
+      "citation": "A theory of timed automata (1994). Theoretical Computer Science. https://doi.org/10.1016/0304-3975(94)90010-8",
+      "year": 1994,
+      "authors": [
+        "Rajeev Alur",
+        "David L. Dill"
+      ],
+      "summary": "This source contributes concepts relevant to A theory of timed automata and is included for orchestration, verification, or contract-theoretic grounding.",
+      "assumptions": [
+        "Time is dense and non-negative; clocks evolve synchronously with unit rate.",
+        "Guards and invariants are clock constraints over C."
+      ],
+      "contributions": [
+        "Defines timed automata theory and decidability results for key verification problems."
+      ],
+      "claims": [
+        "Real-time systems can be analyzed algorithmically with clock-constraint abstractions."
+      ],
+      "conclusions": [
+        "Timed automata provide a tractable model for real-time verification under bounded clock structure."
+      ],
+      "limitations": [
+        "State-space growth and undecidability emerge for richer hybrid extensions."
+      ],
+      "future_work": [
+        "Improve symbolic algorithms and tools for larger real-time systems."
+      ],
+      "key_equations": [
+        "Timed automaton A = (L, l0, C, Sigma, E, Inv), where C is a finite set of clocks and E transition guards/reset relations."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "Real-time systems can be analyzed algorithmically with clock-constraint abstractions."
+        }
+      ]
+    },
+    {
+      "id": "S030",
+      "title": "Automatic verification of finite-state concurrent systems using temporal logic specifications",
+      "url": "https://doi.org/10.1145/5397.5399",
+      "source_type": "paper",
+      "citation": "Automatic verification of finite-state concurrent systems using temporal logic specifications (1986). ACM TOPLAS. https://doi.org/10.1145/5397.5399",
+      "year": 1986,
+      "authors": [
+        "E. M. Clarke",
+        "E. A. Emerson",
+        "A. P. Sistla"
+      ],
+      "summary": "We give an efficient procedure for verifying that a finite-state concurrent system meets a specification expressed in a (propositional, branching-time) temporal logic. Our algorithm has complexity linear in both the size of the specification and the size of the global state graph for the concurrent system. We also show...",
+      "contributions": [
+        "We give an efficient procedure for verifying that a finite-state concurrent system meets a specification expressed in a (propositional, branching-time) temporal logic."
+      ],
+      "claims": [
+        "We give an efficient procedure for verifying that a finite-state concurrent system meets a specification expressed in a (propositional, branching-time) temporal logic."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "We give an efficient procedure for verifying that a finite-state concurrent system meets a specification expressed in a (propositional, branching-time) temporal logic."
+        }
+      ]
+    },
+    {
+      "id": "S031",
+      "title": "Z3: An Efficient SMT Solver",
+      "url": "https://doi.org/10.1007/978-3-540-78800-3_24",
+      "source_type": "paper",
+      "citation": "Z3: An Efficient SMT Solver (2008). TACAS. https://doi.org/10.1007/978-3-540-78800-3_24",
+      "year": 2008,
+      "authors": [
+        "Leonardo de Moura",
+        "Nikolaj Bj\u00f8rner"
+      ],
+      "summary": "This source contributes concepts relevant to Z3: An Efficient SMT Solver and is included for orchestration, verification, or contract-theoretic grounding.",
+      "assumptions": [
+        "Formulas are encoded in decidable theory fragments supported by solver engines."
+      ],
+      "contributions": [
+        "Introduces Z3 architecture and algorithms for efficient SMT solving."
+      ],
+      "claims": [
+        "Layered SAT+theory reasoning can scale to practical verification workloads."
+      ],
+      "conclusions": [
+        "SMT solvers are central infrastructure for automated reasoning pipelines."
+      ],
+      "limitations": [
+        "Performance depends on encoding quality and theory-combination structure."
+      ],
+      "future_work": [
+        "Extend theories, proof production, and optimization backends."
+      ],
+      "key_equations": [
+        "SMT satisfiability query: decide Sat(phi) for first-order formula phi over background theories T."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "Layered SAT+theory reasoning can scale to practical verification workloads."
+        }
+      ]
+    },
+    {
+      "id": "S032",
+      "title": "Distributed snapshots",
+      "url": "https://doi.org/10.1145/214451.214456",
+      "source_type": "paper",
+      "citation": "Distributed snapshots (1985). ACM TOCS. https://doi.org/10.1145/214451.214456",
+      "year": 1985,
+      "authors": [
+        "K. Mani Chandy",
+        "Leslie Lamport"
+      ],
+      "summary": "This paper presents an algorithm by which a process in a distributed system determines a global state of the system during a computation. Many problems in distributed systems can be cast in terms of the problem of detecting global states. For instance, the global state detection algorithm helps to solve an important cl...",
+      "contributions": [
+        "This paper presents an algorithm by which a process in a distributed system determines a global state of the system during a computation."
+      ],
+      "claims": [
+        "This paper presents an algorithm by which a process in a distributed system determines a global state of the system during a computation."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "This paper presents an algorithm by which a process in a distributed system determines a global state of the system during a computation."
+        }
+      ]
+    },
+    {
+      "id": "S033",
+      "title": "ACM SIGACT news distributed computing column 5",
+      "url": "https://doi.org/10.1145/568425.568433",
+      "source_type": "paper",
+      "citation": "ACM SIGACT news distributed computing column 5 (2001). ACM SIGACT News. https://doi.org/10.1145/568425.568433",
+      "year": 2001,
+      "authors": [
+        "Sergio Rajsbaum"
+      ],
+      "summary": "The Distributed Computing Column covers the theory of systems that are composed of a number of interacting computing elements. These include problems of communication and networking, databases, distributed shared memory, multiprocessor architectures, operating systems, verification internet, and the web.This issue cons...",
+      "contributions": [
+        "The Distributed Computing Column covers the theory of systems that are composed of a number of interacting computing elements."
+      ],
+      "claims": [
+        "The Distributed Computing Column covers the theory of systems that are composed of a number of interacting computing elements."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "The Distributed Computing Column covers the theory of systems that are composed of a number of interacting computing elements."
+        }
+      ]
+    },
+    {
+      "id": "S034",
+      "title": "THE APPLICATION OF PETRI NETS TO WORKFLOW MANAGEMENT",
+      "url": "https://doi.org/10.1142/S0218126698000043",
+      "source_type": "paper",
+      "citation": "THE APPLICATION OF PETRI NETS TO WORKFLOW MANAGEMENT (1998). Journal of Circuits, Systems, and Computers. https://doi.org/10.1142/S0218126698000043",
+      "year": 1998,
+      "authors": [
+        "W. M. P. VAN DER AALST"
+      ],
+      "summary": "Workflow management promises a new solution to an age-old problem: controlling, monitoring, optimizing and supporting business processes. What is new about workflow management is the explicit representation of the business process logic which allows for computerized support. This paper discusses the use of Petri nets i...",
+      "contributions": [
+        "Workflow management promises a new solution to an age-old problem: controlling, monitoring, optimizing and supporting business processes."
+      ],
+      "claims": [
+        "Workflow management promises a new solution to an age-old problem: controlling, monitoring, optimizing and supporting business processes."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "Workflow management promises a new solution to an age-old problem: controlling, monitoring, optimizing and supporting business processes."
+        }
+      ]
+    },
+    {
+      "id": "S035",
+      "title": "Web services orchestration and choreography",
+      "url": "https://doi.org/10.1109/MC.2003.1236471",
+      "source_type": "paper",
+      "citation": "Web services orchestration and choreography (2003). IEEE Computer. https://doi.org/10.1109/MC.2003.1236471",
+      "year": 2003,
+      "authors": [
+        "C. Peltz"
+      ],
+      "summary": "This source contributes concepts relevant to Web services orchestration and choreography and is included for orchestration, verification, or contract-theoretic grounding.",
+      "contributions": [
+        "This source contributes concepts relevant to Web services orchestration and choreography and is included for orchestration, verification, or contract-theoretic grounding."
+      ],
+      "claims": [
+        "This source contributes concepts relevant to Web services orchestration and choreography and is included for orchestration, verification, or contract-theoretic grounding."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "This source contributes concepts relevant to Web services orchestration and choreography and is included for orchestration, verification, or contract-theoretic grounding."
+        }
+      ]
+    },
+    {
+      "id": "S036",
+      "title": "Continuous Formal Verification of Microservice-Based Process Flows",
+      "url": "https://doi.org/10.1007/978-3-030-59155-7_31",
+      "source_type": "paper",
+      "citation": "Continuous Formal Verification of Microservice-Based Process Flows (2020). BPM Workshops. https://doi.org/10.1007/978-3-030-59155-7_31",
+      "year": 2020,
+      "authors": [
+        "Matteo Camilli"
+      ],
+      "summary": "This source contributes concepts relevant to Continuous Formal Verification of Microservice-Based Process Flows and is included for orchestration, verification, or contract-theoretic grounding.",
+      "contributions": [
+        "This source contributes concepts relevant to Continuous Formal Verification of Microservice-Based Process Flows and is included for orchestration, verification, or contract-theoretic grounding."
+      ],
+      "claims": [
+        "This source contributes concepts relevant to Continuous Formal Verification of Microservice-Based Process Flows and is included for orchestration, verification, or contract-theoretic grounding."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "This source contributes concepts relevant to Continuous Formal Verification of Microservice-Based Process Flows and is included for orchestration, verification, or contract-theoretic grounding."
+        }
+      ]
+    },
+    {
+      "id": "S037",
+      "title": "Business Process Management: A Comprehensive Survey",
+      "url": "https://doi.org/10.1155/2013/507984",
+      "source_type": "paper",
+      "citation": "Business Process Management: A Comprehensive Survey (2013). ISRN Software Engineering. https://doi.org/10.1155/2013/507984",
+      "year": 2013,
+      "authors": [
+        "Wil M. P. van der Aalst"
+      ],
+      "summary": "Business Process Management (BPM) research resulted in a plethora of methods, techniques, and tools to support the design, enactment, management, and analysis of operational business processes. This survey aims to structure these results and provide an overview of the state-of-the-art in BPM. In BPM the concept of a pr...",
+      "contributions": [
+        "Business Process Management (BPM) research resulted in a plethora of methods, techniques, and tools to support the design, enactment, management, and analysis of operational business processes."
+      ],
+      "claims": [
+        "Business Process Management (BPM) research resulted in a plethora of methods, techniques, and tools to support the design, enactment, management, and analysis of operational business processes."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "Business Process Management (BPM) research resulted in a plethora of methods, techniques, and tools to support the design, enactment, management, and analysis of operational business processes."
+        }
+      ]
+    },
+    {
+      "id": "S038",
+      "title": "Runtime Verification",
+      "url": "https://doi.org/10.1007/978-3-540-89247-2",
+      "source_type": "report",
+      "citation": "Runtime Verification (2008). Lecture Notes in Computer Science. https://doi.org/10.1007/978-3-540-89247-2",
+      "year": 2008,
+      "authors": [
+        "Martin Leucker (editor)"
+      ],
+      "summary": "This source contributes concepts relevant to Runtime Verification and is included for orchestration, verification, or contract-theoretic grounding.",
+      "contributions": [
+        "This source contributes concepts relevant to Runtime Verification and is included for orchestration, verification, or contract-theoretic grounding."
+      ],
+      "claims": [
+        "This source contributes concepts relevant to Runtime Verification and is included for orchestration, verification, or contract-theoretic grounding."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "This source contributes concepts relevant to Runtime Verification and is included for orchestration, verification, or contract-theoretic grounding."
+        }
+      ]
+    },
+    {
+      "id": "S039",
+      "title": "The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery",
+      "url": "https://arxiv.org/abs/2408.06292",
+      "source_type": "paper",
+      "citation": "Lu, C., Lu, C., Lange, R. T., & Clune, J. (2024). The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery. arXiv:2408.06292.",
+      "year": 2024,
+      "authors": [
+        "Chris Lu",
+        "Cong Lu",
+        "Robert Tjarko Lange",
+        "Jakob Foerster",
+        "Jeff Clune",
+        "David Ha"
+      ],
+      "summary": "Proposes an end-to-end autonomous research pipeline that generates ideas, writes code, executes experiments, drafts papers, and performs automated review.",
+      "assumptions": [
+        "Ambient setting is machine-learning research tasks with executable template codebases and accessible compute tooling.",
+        "Foundation models can iteratively edit code, run experiments, and produce manuscript artifacts over discrete pipeline stages.",
+        "Automated review signals are treated as surrogate acceptance-quality estimates within the stated benchmark regime.",
+        "Agentic coding and iterative experimentation can produce publishable scientific outputs in bounded domains.",
+        "Automated review approximates useful quality signals.",
+        "Template constraints improve reliability."
+      ],
+      "contributions": [
+        "Introduces a full-cycle agentic pipeline for autonomous scientific discovery across idea generation, experimentation, writing, and review.",
+        "Defines focused and open-ended execution modes with iterative archive growth.",
+        "Provides empirical evidence that automated reviewer outputs correlate with human review outcomes in the reported setup.",
+        "Unifies autonomous ideation, experiment execution, and manuscript generation.",
+        "Defines practical runtime/attempt budgets for robust long-run automation.",
+        "Benchmarks autonomous scientific output quality."
+      ],
+      "claims": [
+        "Integrated multi-agent orchestration can complete the end-to-end research lifecycle with materially lower human intervention.",
+        "Quality improves with increased test-time compute and stronger base models in the study settings.",
+        "Automated pipeline can generate non-trivial scientific manuscripts with end-to-end traceability.",
+        "Iterative coding/experiment loops improve outcomes versus one-shot generation."
+      ],
+      "conclusions": [
+        "Agentic automation can now cover broader portions of the research loop than prior component-level automation systems.",
+        "Autonomous research pipelines are feasible in constrained ML settings with explicit control policies."
+      ],
+      "limitations": [
+        "Evidence is currently concentrated in machine-learning domains and may not transfer without adaptation to other scientific fields.",
+        "Automated reviewer quality remains a proxy and can encode model and venue-specific biases.",
+        "Domain scope and dependence on frontier models/tooling remain constraints."
+      ],
+      "future_work": [
+        "Stronger external validation with independent human review panels and multi-domain studies.",
+        "More formal safety and reproducibility constraints for open-ended autonomous loops.",
+        "Broaden domain transfer and strengthen reviewer/calibration reliability."
+      ],
+      "key_equations": [
+        "Per-paper automation cost is bounded as C_paper < 15 USD under the reported execution regime and model settings.",
+        "Reviewer balanced accuracy is reported with BA = (TPR + TNR)/2, with automated reviewer performance around 0.65 versus human 0.66 on the cited evaluation set.",
+        "Structured objective over idea novelty/feasibility/interestingness under iterative refinement constraints."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "Integrated multi-agent orchestration can complete the end-to-end research lifecycle with materially lower human intervention."
+        },
+        {
+          "atom_type": "parameter",
+          "locator": "knowledge/text/2408.06292.txt:1989-2014",
+          "content": "Max experiments is 5, max attempts is 4, with 7200-second experiment timeout and 600-second plotting timeout."
+        },
+        {
+          "atom_type": "procedure",
+          "locator": "knowledge/text/2408.06292.txt:154-212",
+          "content": "Pipeline iterates over idea generation, experiment execution with repair retries, and manuscript write-up before automated review."
+        }
+      ]
+    },
+    {
+      "id": "S040",
+      "title": "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering",
+      "url": "https://arxiv.org/abs/2405.15793",
+      "source_type": "paper",
+      "citation": "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering (2024). arXiv. https://arxiv.org/abs/2405.15793",
+      "year": 2024,
+      "authors": [
+        "John Yang",
+        "Carlos E. Jimenez",
+        "Alexander Wettig",
+        "Kilian Lieret",
+        "Shunyu Yao",
+        "Karthik Narasimhan"
+      ],
+      "summary": "Demonstrates that interface design between agents and software environments materially affects autonomous software-engineering performance.",
+      "assumptions": [
+        "Task environment is repository-grounded software engineering with executable test suites and shell/file-system actions.",
+        "Performance sensitivity to interface design is measurable holding base model family fixed.",
+        "Task-level repository interaction is a better substrate than static patch generation alone.",
+        "Context and action history controls significantly influence agent performance."
+      ],
+      "contributions": [
+        "Defines ACI as a first-class design dimension for language-model agents.",
+        "Implements SWE-agent with commands and navigation primitives tailored for repository-centric problem solving.",
+        "Shows large absolute gains relative to non-interactive or default-shell-only baselines on reported benchmarks.",
+        "Introduces LM-friendly ACI for repository-level bug fixing.",
+        "Provides ablations and hyperparameter sweeps on SWE-bench.",
+        "Quantifies cost-performance tradeoffs for autonomous coding agents."
+      ],
+      "claims": [
+        "ACI design substantially changes software-agent effectiveness independent of model weight updates.",
+        "SWE-agent outperforms non-interactive baselines on SWE-bench.",
+        "Interface affordances drive substantial gains versus shell-only interaction."
+      ],
+      "conclusions": [
+        "Tooling abstractions around the model can be as important as prompt changes for agent reliability and throughput.",
+        "Agent-computer interface quality is a central factor in practical autonomous software engineering."
+      ],
+      "limitations": [
+        "Results depend on benchmark composition and may vary with repository/test harness complexity.",
+        "Generalization to non-software domains is not established in this work.",
+        "Benchmark- and model-dependent results; higher costs than some baselines."
+      ],
+      "future_work": [
+        "Extend ACI design to broader digital environments and richer planning horizons.",
+        "Improve failure-mode handling and broaden language/repository coverage."
+      ],
+      "key_equations": [
+        "pass@1 = solved_instances / total_instances over the benchmark split, with reported pass@1 values 0.125 (SWE-bench) and 0.877 (HumanEvalFix).",
+        "Primary metric: %Resolved (pass@1) over benchmark tasks."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "ACI design substantially changes software-agent effectiveness independent of model weight updates."
+        },
+        {
+          "atom_type": "parameter",
+          "locator": "knowledge/text/2405.15793.txt:311-316,1947-1972",
+          "content": "SWE-bench has 2,294 tasks; Lite has 300; evaluation fixes temperature/window/history at 0.0/100/Last-5."
+        },
+        {
+          "atom_type": "procedure",
+          "locator": "knowledge/text/2405.15793.txt:321-355",
+          "content": "Runs controlled comparisons across RAG, shell-only, and SWE-agent under a capped per-instance cost budget."
+        }
+      ]
+    },
+    {
+      "id": "S041",
+      "title": "Benchmark Self-Evolving: A Multi-Agent Framework for Dynamic LLM Evaluation",
+      "url": "https://arxiv.org/abs/2402.11443",
+      "source_type": "paper",
+      "citation": "Benchmark Self-Evolving: A Multi-Agent Framework for Dynamic LLM Evaluation (2024). arXiv. https://arxiv.org/abs/2402.11443",
+      "year": 2024,
+      "authors": [
+        "Siyuan Wang",
+        "Zhuohan Long",
+        "Zhihao Fan",
+        "Zhongyu Wei",
+        "Xuanjing Huang",
+        "Haotian Sun"
+      ],
+      "summary": "Proposes a multi-agent benchmark evolution framework that rewrites benchmark items via six reframing operations to stress-test LLM robustness.",
+      "assumptions": [
+        "Original benchmark items are semantically transformable while preserving task intent under controlled reframing operators.",
+        "Performance deltas between original and evolved sets indicate robustness limitations rather than pure random noise.",
+        "Static benchmarks under-represent fast capability shifts in LLMs.",
+        "Controlled instance evolution can maintain evaluation validity while increasing challenge."
+      ],
+      "contributions": [
+        "Defines a scalable multi-agent process for dynamic benchmark generation.",
+        "Introduces six reframing operation categories spanning question/context perturbations and composition changes.",
+        "Reports broader and sharper model-performance separation under evolved benchmarks.",
+        "Defines creator/verifier/option-formulator agent roles for evolving benchmarks.",
+        "Introduces scalable, robust, and fine-grained evaluation directions.",
+        "Extends multiple reasoning datasets with reframed instances."
+      ],
+      "claims": [
+        "Static benchmark snapshots underestimate capability gaps for rapidly changing LLM families.",
+        "Self-evolving benchmarks widen model performance gaps and reveal hidden weaknesses.",
+        "Multi-agent generation plus verification can preserve evaluation reliability."
+      ],
+      "conclusions": [
+        "Dynamic self-evolving evaluation surfaces robustness deficits hidden by static benchmark protocols.",
+        "Dynamic benchmark evolution is a practical complement to static evaluation sets."
+      ],
+      "limitations": [
+        "Transformation quality and semantic fidelity checks can be costly and may vary by task family.",
+        "Prompting choices and generator-model biases can influence evolved distributions."
+      ],
+      "future_work": [
+        "Stronger transformation validity proofs and contamination-resistant evolution policies.",
+        "Expand tasks and improve control over evolution difficulty calibration."
+      ],
+      "key_equations": [
+        "Given benchmark set D and reframing operators r_k, evolving benchmark instances are generated as D_prime = union_k r_k(D), where k indexes six operation families."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "Static benchmark snapshots underestimate capability gaps for rapidly changing LLM families."
+        },
+        {
+          "atom_type": "parameter",
+          "locator": "knowledge/text/2402.11443.txt:533-543",
+          "content": "Evaluation evolves four datasets with 100 sampled instances each and six reframing operations where applicable."
+        },
+        {
+          "atom_type": "procedure",
+          "locator": "knowledge/text/2402.11443.txt:369-399",
+          "content": "Creator/verifier/option-formulator agent roles enforce correctness and binary-choice fine-grained evaluation."
+        }
+      ]
+    },
+    {
+      "id": "S042",
+      "title": "Towards end-to-end automation of AI research",
+      "url": "https://doi.org/10.1038/s41586-026-10265-5",
+      "source_type": "article",
+      "citation": "Towards end-to-end automation of AI research. Nature 651, 914-919 (2026). https://doi.org/10.1038/s41586-026-10265-5",
+      "year": 2026,
+      "authors": [
+        "Chris Lu",
+        "Cong Lu",
+        "Robert Tjarko Lange",
+        "Yutaro Yamada",
+        "Shengran Hu",
+        "Jakob Foerster"
+      ],
+      "summary": "Reports an integrated AI-research automation stack covering ideation, staged experimentation, writing, and automated reviewing with empirical comparisons against historical review outcomes.",
+      "assumptions": [
+        "Scientific pipeline is modeled as discrete stages from idea generation to peer-review simulation with measurable outputs.",
+        "Foundation model improvements and increased test-time compute are expected to increase generated-paper quality in this regime.",
+        "Staged experiment management and controlled tree search can improve autonomous research reliability.",
+        "Automated reviewer ensembles can approximate useful peer-review signals."
+      ],
+      "contributions": [
+        "Provides peer-reviewed evidence for full-lifecycle research automation in AI.",
+        "Evaluates focused template-based and template-free open-ended operation modes.",
+        "Reports real submission experiment where AI-generated manuscripts passed an initial peer-review stage.",
+        "Combines idea generation, experiment tree search, writing, and reviewing in one workflow.",
+        "Defines stage-level orchestration with stopping criteria and runtime constraints.",
+        "Benchmarks automated reviewer behavior against historical human decision data."
+      ],
+      "claims": [
+        "End-to-end automated research has crossed a threshold from component automation to integrated lifecycle execution.",
+        "Automated reviewer reaches comparable accuracy bands to human baselines in evaluated settings.",
+        "Quality signals improve with stronger underlying model releases."
+      ],
+      "conclusions": [
+        "Agentic orchestration with strong foundation models can produce publishable-quality research artifacts under bounded conditions.",
+        "End-to-end research automation is feasible in bounded ML domains with explicit governance and staged control."
+      ],
+      "limitations": [
+        "Current demonstrations are centered on AI research tasks and may not extrapolate directly to experimental sciences requiring wet-lab infrastructure.",
+        "Peer-review outcomes are venue-dependent and not equivalent to broad scientific validation.",
+        "Current scope is computational experiments and selected venues/benchmarks."
+      ],
+      "future_work": [
+        "Independent replication across domains and stricter external evaluation protocols.",
+        "Extend to broader scientific domains and stronger safety/governance controls."
+      ],
+      "key_equations": [
+        "Acceptance-rate reference in reported workshop setting is A = accepted/submitted = 0.70 for the target venue context described in the article.",
+        "Balanced-accuracy/F1 evaluation framework for reviewer performance comparison."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "End-to-end automated research has crossed a threshold from component automation to integrated lifecycle execution."
+        },
+        {
+          "atom_type": "parameter",
+          "locator": "knowledge/text/s41586-026-10265-5.txt:270-304",
+          "content": "Experiment manager uses four stages and limits each tree-search node to one-hour runtime."
+        },
+        {
+          "atom_type": "procedure",
+          "locator": "knowledge/text/s41586-026-10265-5.txt:292-300",
+          "content": "Automated Reviewer aggregates a 5-run ensemble and uses bootstrap intervals for validation versus human decisions."
+        }
+      ]
+    }
+  ]
+}

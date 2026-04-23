@@ -1,0 +1,1 @@
+{"claim_id": "CLM-EXP-001", "result": "counterexample_detected", "detail": "CE1 witnesses violate adapter closure under fail-open diagnostics."}

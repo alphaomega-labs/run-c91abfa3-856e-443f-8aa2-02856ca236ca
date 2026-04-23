@@ -1,0 +1,86 @@
+{
+  "claim_support": {
+    "CLM-EXP-001": {
+      "status": "mixed",
+      "reason": "L1/L2/T1 checks pass in fail-closed decidable-guard regime, but CE1 counterexamples appear when adapter closure is violated and fail-open mode is used.",
+      "appendix_artifact": "paper/appendix/app_contract_safety_counterexamples.tex"
+    },
+    "CLM-EXP-002": {
+      "status": "supported",
+      "reason": "Bounded monotone settings satisfy tau_halt <= H across audited seeds; impossibility witnesses appear outside bounded monotone regime as predicted by P1.",
+      "appendix_artifact": "paper/appendix/app_recoverability_impossibility.tex"
+    },
+    "CLM-EXP-003": {
+      "status": "pending",
+      "reason": "External comparator traces were version-pinned and reachability-checked but not fully materialized in this proof-first iteration.",
+      "appendix_artifact": "experiments/contract_graph_validation/reports/claim_validation_audit_report.md"
+    }
+  },
+  "figures": [
+    "paper/figures/fig_invariant_violation_boundary.pdf",
+    "paper/figures/fig_bounded_vs_unbounded_halt_envelope.pdf",
+    "paper/figures/fig_claim_regime_mismatch_panels.pdf"
+  ],
+  "tables": [
+    "paper/tables/tab_theorem_audit_safety.csv",
+    "paper/tables/tab_recoverability_impossibility_audit.csv",
+    "paper/tables/tab_theorem_audit_master.csv"
+  ],
+  "datasets": [
+    "experiments/contract_graph_validation/data/quarks_snapshot.json",
+    "experiments/contract_graph_validation/artifacts/counterexamples/claim_clm_exp_001.jsonl"
+  ],
+  "sympy_report": [
+    "experiments/contract_graph_validation/reports/sympy_report.md",
+    "experiments/contract_graph_validation/reports/sympy_report.json"
+  ],
+  "figure_captions": {
+    "paper/figures/fig_invariant_violation_boundary.pdf": {
+      "panels": [
+        "Single panel"
+      ],
+      "variables": "x=adapter violation rate; y=invariant preservation rate",
+      "takeaway": "Fail-closed mode keeps higher invariant-preservation rates than fail-open across matched violation rates.",
+      "uncertainty": "Deterministic seeded sweep; uncertainty represented by regime contrast rather than stochastic spread in this panel."
+    },
+    "paper/figures/fig_bounded_vs_unbounded_halt_envelope.pdf": {
+      "panels": [
+        "Left: bounded regime",
+        "Right: unbounded regime"
+      ],
+      "variables": "y=halt steps; bars are mean over seeded runs",
+      "takeaway": "Bounded monotone controllers stay within finite envelope; unbounded/non-monotone regimes inflate halt steps and violate finite guarantees.",
+      "uncertainty": "95% CI from seeded samples using normal approximation."
+    },
+    "paper/figures/fig_claim_regime_mismatch_panels.pdf": {
+      "panels": [
+        "Strict theorem regime",
+        "Relaxed regime",
+        "Out-of-regime"
+      ],
+      "variables": "y=regime match precision",
+      "takeaway": "Theorem applicability degrades as checks move from strict to relaxed to out-of-regime filters.",
+      "uncertainty": "95% CI from seeded precision values."
+    }
+  },
+  "confirmatory_analysis_outcomes": [
+    {
+      "analysis": "Assumption ablation over validator mode and adapter-violation rate",
+      "claim_id": "CLM-EXP-001",
+      "effect": "weakened",
+      "note": "Fail-open plus adapter violations triggers CE1 and reduces invariance evidence."
+    },
+    {
+      "analysis": "Bound sensitivity over branching factor and escalation policy",
+      "claim_id": "CLM-EXP-002",
+      "effect": "strengthened",
+      "note": "Bounded monotone runs satisfy finite halt envelope while unbounded/non-monotone runs produce impossibility witnesses."
+    },
+    {
+      "analysis": "Regime-filter robustness audit (strict/relaxed/out-of-regime)",
+      "claim_id": "CLM-EXP-003",
+      "effect": "unchanged",
+      "note": "Diagnostic finding supports claim-scope boundaries but does not yet upgrade external-comparator theorem evidence."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "experiment_id": "contract_graph_validation",
+  "claim_ids": ["CLM-EXP-001", "CLM-EXP-002", "CLM-EXP-003"],
+  "quarks_root": "resources/codebases/quarks-e2c886f43f88/quarks/backend/src/quarks",
+  "output_dir": "experiments/contract_graph_validation",
+  "paper_dirs": {
+    "figures": "paper/figures",
+    "tables": "paper/tables",
+    "data": "paper/data",
+    "appendix": "paper/appendix"
+  },
+  "seeds": {
+    "exp_pf_001": [11, 23, 37, 53],
+    "exp_pf_002": [11, 23, 37, 53, 71],
+    "exp_pf_003": [13, 29, 47, 61]
+  }
+}

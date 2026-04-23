@@ -1,0 +1,16 @@
+--- a/adapters/comparator_trace_adapter.py
++++ b/adapters/comparator_trace_adapter.py
+@@
+-# Placeholder adapter
++"""Comparator trace adapter patch sketch.
++
++This patch file records the minimal adapter shim interface expected when
++external trace corpora are materialized in later iterations.
++"""
++
++def map_to_theorem_regime(trace_record):
++    return {
++        "regime_filter": trace_record.get("regime_filter", "out_of_regime"),
++        "validator_semantics": trace_record.get("validator_semantics", "unknown"),
++        "claim_scope": trace_record.get("claim_scope", []),
++    }

@@ -1,0 +1,33 @@
+{
+  "artifacts": [],
+  "code": [
+    "code/run_experiments.py",
+    "code/quarks_graph_adapter.py",
+    "code/contract_graph_theorems.py",
+    "code/smt_sympy_audit.py",
+    "code/theorem_boundary_analysis.py",
+    "code/build_claim_reports.py",
+    "code/counterexample_generator.py",
+    "code/policy_trace_generator.py",
+    "code/comparator_trace_adapters.patch"
+  ],
+  "created_at": "2026-04-23T19:27:42.135336+00:00",
+  "paper": {
+    "bibtex": "paper/references.bib",
+    "latex": "paper/main.tex",
+    "pdf": "paper/main.pdf",
+    "thumbnail": "paper/thumbnail.png"
+  },
+  "phases": [
+    "writing_presentation"
+  ],
+  "session_id": "c91abfa3-856e-443f-8aa2-02856ca236ca",
+  "sources": null,
+  "workspace": {
+    "experiments": "experiments",
+    "knowledge": "knowledge",
+    "paper_data": "paper/data",
+    "paper_figures": "paper/figures",
+    "paper_tables": "paper/tables"
+  }
+}
